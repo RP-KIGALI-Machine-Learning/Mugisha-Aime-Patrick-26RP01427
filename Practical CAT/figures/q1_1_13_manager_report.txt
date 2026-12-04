@@ -1,0 +1,20 @@
+
+REPORT TO THE MANAGER — ISOKO SUPERMARKET CUSTOMER SEGMENTS
+
+Dear Manager,
+
+We analysed 300 unique customer records using unsupervised learning (K-Means, hierarchical clustering and PCA). Instead of one promotion for everyone, the data supports 3 distinct customer segments with different visit patterns, spending levels and payment preferences.
+
+Key findings:
+- Customers differ strongly in how often they visit versus how much they spend per visit.
+- Higher-income customers tend to make fewer trips with larger baskets; other customers visit often for smaller top-ups and rely more on Mobile Money.
+- K-Means and hierarchical clustering show substantial agreement (ARI = 0.98), which increases confidence that the segments reflect real structure.
+
+Recommended direction: stop blanket promotions. Match offers to each segment (premium/bulk vs frequent small vouchers vs MoMo cashback), as detailed in the segment table in section 1.7.
+
+Limitations:
+1. The dataset is simulated training data and may not fully match real Isoko shoppers; results should be validated on live transactional data.
+2. Clustering depends on the selected features, median imputation and scaling choices; missing demographics (household size, preferred categories) could refine segments further.
+
+Respectfully,
+Data Analytics Team

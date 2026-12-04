@@ -1,0 +1,901 @@
+PlotID,Province,District,FarmerStratum,PlotArea_sqm,PlotAreaBloc_sqm,CropCover_Percent,PlantDensity_Index,CroppingSystemCode,AntiErosion,Agroforestry,LandConsolidation,LandUse,MainCrop
+45163,East,Gatsibo,Agricultural land on hillside,1095.424,1095.4243,15.0,15.0,3.0,1.0,0.0,0.0,Agricultural,Dessert banana
+12656,South,Gisagara,Agricultural land in marshland,451.5176,451.51758,61.0,61.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+45014,East,Gatsibo,Agricultural land on hillside,515.2959,515.2959,95.0,95.0,1.0,1.0,0.0,0.0,Agricultural,Sweet potato
+17630,South,Ruhango,Agricultural land on hillside,690.4763,690.47632,90.0,80.0,1.0,1.0,1.0,0.0,Agricultural,Taro
+2529,North,Gicumbi,Large Scale Farmer/LSF,29687.95,29687.951,25.0,25.0,4.0,1.0,1.0,1.0,Agricultural,Irish potato
+13228,South,Nyaruguru,Agricultural land on hillside,233.2496,233.24963,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+29966,West,Rusizi,Agricultural land on hillside,1435.398,1435.3979,30.0,30.0,4.0,1.0,0.0,0.0,Agricultural,Maize
+26829,West,Nyabihu,Agricultural land on hillside,2665.55,2665.5498,90.0,90.0,2.0,1.0,1.0,0.0,Agricultural,Irish potato
+47945,East,Kirehe,Agricultural land on hillside,2232.757,2232.7571,100.0,90.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+3950,East,Gatsibo,Large Scale Farmer/LSF,506459.7,41514.038,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+50017,East,Ngoma,Agricultural land on hillside,2411.766,2411.7659,10.0,10.0,3.0,0.0,0.0,0.0,Agricultural,Sun flower
+27458,West,Ngororero,Agricultural land on hillside,308.9949,308.99487,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Maize
+31163,West,Nyamasheke,Agricultural land on hillside,1131.571,1131.5708,100.0,100.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+10580,South,Nyanza,Agricultural land on hillside,116.33269200000001,116.0933197,40.0,40.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+27502,West,Ngororero,Agricultural land on hillside,1719.2,1719.1996,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Taro
+50775,East,Ngoma,Agricultural land on hillside,3725.243,3725.2432,60.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+22019,South,Kamonyi,Agricultural land on hillside,679.7783,679.77832,68.0,68.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+47358,East,Kirehe,Agricultural land on hillside,2215.606,2215.6057,41.0,41.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+34841,North,Gakenke,Agricultural land on hillside,902.5173,902.51733,100.0,141.0,1.0,0.0,0.0,0.0,Agricultural,Banana for beer
+34583,North,Gakenke,Agricultural land on hillside,606.2559,606.25586,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Sweet potato
+21418,South,Kamonyi,Agricultural land on hillside,574.4412,574.44116,28.0,28.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+41366,East,Rwamagana,Agricultural land on hillside,826.2517,826.25171,73.0,73.0,3.0,0.0,1.0,0.0,Agricultural,Cooking banana
+9897,South,Nyanza,Agricultural land on hillside,630.0723,630.07227,20.0,20.0,3.0,1.0,0.0,0.0,Agricultural,Coffee
+10889,South,Gisagara,Agricultural land on hillside,2365.774,2365.7739,15.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Sorghum
+51163,East,Ngoma,Agricultural land on hillside,757.1733,757.17334,25.0,25.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+37187,North,Burera,Agricultural land on hillside,1401.953,1401.9534,40.0,40.0,4.0,1.0,1.0,0.0,Agricultural,Sweet potato
+24534,West,Rutsiro,Agricultural land on hillside,255.4281,255.4281,45.0,45.0,2.0,1.0,0.0,0.0,Agricultural,Irish potato
+16825,South,Ruhango,Agricultural land on hillside,207.478,207.47803,98.0,98.0,1.0,0.0,0.0,0.0,Agricultural,Soybean
+14627,South,Huye,Agricultural land on hillside,364.7739,364.77393,100.0,80.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+28789,West,Ngororero,Agricultural land on hillside,736.5155,736.5155,95.0,70.0,1.0,0.0,0.0,0.0,Agricultural,Wheat
+42447,East,Nyagatare,Agricultural land on hillside,2879.614,2879.6143,23.0,30.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+37995,North,Gicumbi,Agricultural land on hillside,1100.099,1100.0989,95.0,95.0,1.0,1.0,1.0,0.0,Agricultural,Climbing bean
+36255,North,Musanze,Agricultural land on hillside,652.5842,652.58423,100.0,100.0,1.0,0.0,1.0,0.0,Agricultural,Maize
+30984,West,Nyamasheke,Agricultural land on hillside,801.1997,801.19971,50.0,100.0,3.0,1.0,1.0,0.0,Agricultural,Sugar cane
+6565,Kigali,Nyarugenge,Agricultural land in marshland,3597.173,3597.1733,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Sugar cane
+48806,East,Kirehe,Agricultural land on hillside,3132.103,3132.1025,64.0,64.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+13415,South,Nyaruguru,Agricultural land on hillside,206.7307,206.73071,50.0,70.0,2.0,1.0,0.0,0.0,Agricultural,Pea
+5969,East,Bugesera,Large Scale Farmer/LSF,158184.5,17300.598,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+32180,West,Nyamasheke,Agricultural land on hillside,301.8066,301.80664,99.0,99.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+27228,West,Nyabihu,Mixed,369.3303,369.33032,91.0,25.0,3.0,1.0,0.0,0.0,Agricultural,Irish potato
+40514,East,Rwamagana,Agricultural land on hillside,1324.15,1324.1499,10.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Coffee
+11286,South,Gisagara,Agricultural land on hillside,4639.723,4639.7231,14.0,14.0,4.0,1.0,1.0,0.0,Agricultural,Cooking banana
+30449,West,Rusizi,Agricultural land on hillside,1426.012,1426.0123,35.0,40.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+5241,East,Ngoma,Large Scale Farmer/LSF,1118777.0,62947.931,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+21230,South,Kamonyi,Agricultural land on hillside,234.334,234.33398,36.0,45.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+51837,East,Ngoma,Mixed,520.3589,520.35889,58.0,58.0,4.0,0.0,1.0,0.0,Agricultural,Cooking banana
+31973,West,Nyamasheke,Agricultural land on hillside,300.6477,300.6477,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Maize
+27133,West,Nyabihu,Agricultural land on hillside,322.5081,322.50806,83.0,83.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+49213,East,Kirehe,Agricultural land on hillside,1534.446,1534.446,90.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Irish potato
+49701,East,Kirehe,Mixed,2655.42,2655.4204,90.0,90.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+48893,East,Kirehe,Agricultural land on hillside,1902.774,1902.7739,90.0,100.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+28809,West,Ngororero,Agricultural land on hillside,1984.377,1984.3766,70.0,85.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+24208,West,Rutsiro,Agricultural land on hillside,991.0677,991.06775,20.0,25.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+996,South,Gisagara,Large Scale Farmer/LSF,1018717.0,8267.3318,99.0,99.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+17815,South,Ruhango,Agricultural land on hillside,1910.827,1910.8267,10.0,10.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+40966,East,Rwamagana,Agricultural land on hillside,1547.108,1547.1084,64.0,64.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+44567,East,Gatsibo,Agricultural land on hillside,550.6182,550.61816,90.0,90.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+52310,East,Bugesera,Agricultural land on hillside,1350.402,1350.4021,56.0,56.0,2.0,0.0,1.0,0.0,Agricultural,Cassava
+35717,North,Musanze,Agricultural land on hillside,584.146,584.146,29.0,29.0,2.0,1.0,1.0,0.0,Agricultural,Dessert banana
+21972,South,Kamonyi,Agricultural land on hillside,466.2932,466.29321,18.0,30.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+3354,East,Nyagatare,Large Scale Farmer/LSF,74482.24,74482.246,99.0,99.0,1.0,0.0,0.0,,Pasture,Herbaceous
+14607,South,Huye,Agricultural land on hillside,6154.876,6154.876,100.0,100.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+42288,East,Nyagatare,Agricultural land on hillside,3312.804,3312.8042,80.0,80.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+20758,South,Kamonyi,Agricultural land on hillside,126.9858,126.98584,90.0,100.0,2.0,1.0,1.0,0.0,Agricultural,Climbing bean
+35057,North,Gakenke,Agricultural land on hillside,744.4768,744.47681,100.0,140.0,1.0,1.0,0.0,0.0,Agricultural,Banana for beer
+25375,West,Rutsiro,Agricultural land on hillside,137.4432,137.44324,10.0,10.0,3.0,1.0,0.0,0.0,Agricultural,Pea
+42840,East,Nyagatare,Agricultural land in marshland,1792.214,1792.2141,30.0,25.0,2.0,0.0,1.0,0.0,Agricultural,Sorghum
+35023,North,Gakenke,Agricultural land on hillside,458.9675,458.96753,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Irish potato
+21117,South,Kamonyi,Agricultural land on hillside,1421.941,1421.9412,30.0,20.0,4.0,1.0,0.0,0.0,Agricultural,Sweet potato
+49570,East,Kirehe,Mixed,2412.578,2412.5779,35.0,20.0,4.0,1.0,1.0,0.0,Agricultural,Taro
+21049,South,Kamonyi,Agricultural land on hillside,950.7468,950.74683,7.0,7.0,4.0,1.0,1.0,0.0,Agricultural,Dessert banana
+6007,East,Bugesera,Large Scale Farmer/LSF,749.7341,749.73413,40.0,55.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+8096,Kigali,Kicukiro,Agricultural land on hillside,1642.174,1642.1736,20.0,30.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+30700,West,Rusizi,Mixed,288.3127,288.31274,10.0,10.0,3.0,0.0,0.0,0.0,Agricultural,Soybean
+14784,South,Huye,Agricultural land on hillside,2394.101,2394.1008,35.0,20.0,4.0,1.0,1.0,0.0,Agricultural,Sweet potato
+15295,South,Huye,Mixed,547.9164,547.91638,43.0,43.0,3.0,1.0,1.0,0.0,Agricultural,Coffee
+26553,West,Nyabihu,Agricultural land on hillside,480.8101,480.81006,95.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+38615,North,Gicumbi,Agricultural land on hillside,2525.391,2525.3911,40.0,40.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+36345,North,Musanze,Agricultural land on hillside,2475.177,2475.1775,100.0,100.0,1.0,1.0,0.0,,Pasture,Maize for fodder
+51226,East,Ngoma,Agricultural land on hillside,1389.174,1389.1743,56.0,56.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+11451,South,Gisagara,Agricultural land on hillside,1046.587,1046.5869,20.0,20.0,5.0,0.0,0.0,0.0,Agricultural,Soybean
+44886,East,Gatsibo,Agricultural land on hillside,1422.358,1422.3577,98.0,98.0,1.0,1.0,1.0,0.0,Agricultural,Maize
+35807,North,Musanze,Agricultural land on hillside,864.3955,864.39551,100.0,171.0,2.0,0.0,1.0,0.0,Agricultural,Tree tomato
+40188,East,Rwamagana,Agricultural land on hillside,684.2363,684.23633,91.0,91.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+8318,Kigali,Kicukiro,Agricultural land on hillside,1956.843,1956.843,66.0,66.0,3.0,1.0,1.0,0.0,Agricultural,Mango
+44367,East,Gatsibo,Agricultural land on hillside,4840.949,4840.949,20.0,20.0,5.0,1.0,1.0,0.0,Agricultural,Bush bean
+11639,South,Gisagara,Agricultural land on hillside,5461.517,5461.5168,95.0,95.0,2.0,0.0,0.0,0.0,Agricultural,Soybean
+27322,West,Ngororero,Agricultural land on hillside,911.4414,911.44141,95.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Irish potato
+47406,East,Kirehe,Agricultural land on hillside,1874.366,1874.3662,53.0,60.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+9720,South,Nyanza,Agricultural land on hillside,940.0381,940.03809,45.0,35.0,2.0,1.0,0.0,0.0,Agricultural,Sweet potato
+46231,East,Kayonza,Agricultural land on hillside,6020.478,6020.4783,95.0,95.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+46984,East,Kayonza,Agricultural land on hillside,2384.584,2384.5842,33.0,33.0,4.0,1.0,0.0,0.0,Agricultural,Dessert banana
+49299,East,Kirehe,Agricultural land on hillside,4764.237,4764.2373,24.0,24.0,2.0,0.0,0.0,0.0,Agricultural,Cooking banana
+11840,South,Gisagara,Agricultural land on hillside,618.5657,618.56567,10.0,10.0,2.0,0.0,1.0,0.0,Agricultural,Bush bean
+22145,South,Kamonyi,Agricultural land on hillside,1052.979,1052.9785,16.0,40.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+1664,South,Ruhango,Large Scale Farmer/LSF,535584.1,25256.821,99.0,99.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+18200,South,Ruhango,Agricultural land on hillside,3366.798,3366.7979,100.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+3,Kigali,Gasabo,Large Scale Farmer/LSF,338740.5,29841.618,100.0,100.0,1.0,1.0,0.0,1.0,Pasture,Maize for fodder
+39567,North,Gicumbi,Agricultural land on hillside,914.7236,914.72363,37.0,37.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+23989,West,Karongi,Agricultural land on hillside,676.2311,676.23108,22.0,22.0,2.0,0.0,1.0,0.0,Agricultural,Banana for beer
+29791,West,Rusizi,Agricultural land on hillside,1656.263,1656.2629,100.0,100.0,4.0,1.0,0.0,0.0,Agricultural,Cassava
+49708,East,Kirehe,Mixed,508.6414,508.64136,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+29577,West,Rusizi,Agricultural land on hillside,2771.057,2771.0571,24.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+23660,West,Karongi,Agricultural land on hillside,486.0347,486.03467,15.0,15.0,4.0,1.0,1.0,0.0,Agricultural,Dessert banana
+7612,Kigali,Gasabo,Agricultural land on hillside,1595.079,1595.0786,54.0,54.0,2.0,1.0,1.0,0.0,Agricultural,Banana for beer
+16024,South,Nyamagabe,Agricultural land on hillside,2557.887,2557.8872,20.0,20.0,4.0,1.0,0.0,0.0,Agricultural,Maize
+51812,East,Ngoma,Mixed,2188.385,2188.3845,20.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Sweet potato
+6286,Kigali,Nyarugenge,Agricultural land on hillside,2502.262,2502.2617,52.0,52.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+53687,East,Bugesera,Agricultural land on hillside,2509.868,2509.8684,26.0,26.0,5.0,1.0,1.0,0.0,Agricultural,Cassava
+20530,South,Kamonyi,Agricultural land on hillside,564.8799,564.87988,12.0,12.0,2.0,1.0,1.0,0.0,Agricultural,Coffee
+38312,North,Gicumbi,Agricultural land on hillside,742.4407,742.44067,58.0,60.0,2.0,1.0,1.0,0.0,Agricultural,Climbing bean
+39076,North,Gicumbi,Agricultural land on hillside,976.1123,976.1123,37.0,37.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+28036,West,Ngororero,Agricultural land on hillside,251.9025,251.90247,20.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Sweet potato
+25151,West,Rutsiro,Agricultural land on hillside,999.3934,999.39343,90.0,90.0,1.0,0.0,0.0,0.0,Agricultural,Sweet potato
+867,South,Gisagara,Large Scale Farmer/LSF,1611589.0,37004.02,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+42387,East,Nyagatare,Agricultural land on hillside,9297.344,9297.3435,11.0,40.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+27743,West,Ngororero,Agricultural land on hillside,4296.273,4296.2728,20.0,20.0,4.0,1.0,0.0,0.0,Agricultural,Climbing bean
+50948,East,Ngoma,Agricultural land on hillside,4461.491,4461.4907,80.0,80.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+49910,East,Ngoma,Agricultural land on hillside,1044.101,1044.1006,11.0,11.0,2.0,1.0,1.0,0.0,Agricultural,Banana for beer
+1430,South,Huye,Large Scale Farmer/LSF,426346.8,38946.439,95.0,95.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+16579,South,Nyamagabe,Agricultural land in marshland,116.33269200000001,116.0933197,20.0,20.0,3.0,1.0,0.0,0.0,Agricultural,Amaranth
+53308,East,Bugesera,Agricultural land on hillside,3593.073,3593.0728,10.0,10.0,4.0,0.0,0.0,0.0,Agricultural,Groundnut
+9647,South,Nyanza,Agricultural land on hillside,1337.725,1337.7249,60.0,90.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+18597,South,Muhanga,Agricultural land on hillside,2593.29,2593.2903,40.0,50.0,4.0,1.0,0.0,0.0,Agricultural,Climbing bean
+6989,Kigali,Gasabo,Agricultural land on hillside,2274.523,2274.5227,40.0,85.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+51573,East,Ngoma,Agricultural land on hillside,1288.669,1288.6689,21.0,21.0,4.0,0.0,0.0,0.0,Agricultural,Dessert banana
+40331,East,Rwamagana,Agricultural land on hillside,1622.321,1622.321,56.0,56.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+42429,East,Nyagatare,Agricultural land on hillside,5252.872,5252.8721,24.0,24.0,5.0,1.0,1.0,0.0,Agricultural,Banana for beer
+2572,East,Rwamagana,Large Scale Farmer/LSF,39784.17,39784.166,10.0,35.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+2283,West,Nyamasheke,Large Scale Farmer/LSF,1465862.0,153888.6298999998,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+2401,North,Rulindo,Large Scale Farmer/LSF,246795.5,16049.635,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Rosemary
+11309,South,Gisagara,Agricultural land on hillside,356.1296,356.12964,100.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+42902,East,Nyagatare,Agricultural land in marshland,5855.303,5855.303,40.0,40.0,4.0,0.0,1.0,0.0,Agricultural,Bush bean
+42531,East,Nyagatare,Agricultural land on hillside,639.906,639.90601,50.0,50.0,5.0,0.0,0.0,0.0,Agricultural,Climbing bean
+32844,North,Rulindo,Agricultural land on hillside,1991.035,1991.0354,15.0,15.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+9892,South,Nyanza,Agricultural land on hillside,1341.733,1341.7332,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+42529,East,Nyagatare,Agricultural land on hillside,639.906,639.90601,6.0,6.0,5.0,0.0,0.0,0.0,Agricultural,Dessert banana
+7614,Kigali,Gasabo,Agricultural land on hillside,1595.079,1595.0786,30.0,30.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+24020,West,Karongi,Agricultural land on hillside,799.5114,799.51135,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Cassava
+40358,East,Rwamagana,Agricultural land on hillside,2856.578,2856.5781,16.0,16.0,5.0,1.0,1.0,0.0,Agricultural,Banana for beer
+22180,South,Kamonyi,Agricultural land in marshland,698.749,698.74902,4.0,4.0,3.0,1.0,1.0,0.0,Agricultural,Dessert banana
+52636,East,Bugesera,Agricultural land on hillside,1873.69,1873.6899,36.0,70.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+36719,North,Burera,Agricultural land on hillside,247.9307,247.93066,100.0,50.0,2.0,1.0,0.0,0.0,Agricultural,Irish potato
+43399,East,Nyagatare,Mixed,22645.39,22645.386,25.0,25.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+28482,West,Ngororero,Agricultural land on hillside,5603.184,5603.1836,25.0,15.0,4.0,1.0,1.0,0.0,Agricultural,Sweet potato
+18066,South,Ruhango,Agricultural land on hillside,3278.27,3278.27,45.0,85.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+21270,South,Kamonyi,Agricultural land on hillside,444.5264,444.52637,32.0,60.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+34245,North,Gakenke,Agricultural land on hillside,1151.708,1151.7085,90.0,90.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+20439,South,Kamonyi,Agricultural land on hillside,487.864,487.86401,80.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+34981,North,Gakenke,Agricultural land on hillside,786.4229,786.42285,85.0,85.0,2.0,1.0,1.0,0.0,Agricultural,Millet
+30608,West,Rusizi,Agricultural land in marshland,1027.742,1027.7421,60.0,60.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+9115,South,Nyanza,Agricultural land on hillside,1301.761,1301.7607,55.0,55.0,3.0,1.0,1.0,0.0,Agricultural,Soybean
+14796,South,Huye,Agricultural land on hillside,1082.549,1082.5486,60.0,60.0,2.0,1.0,0.0,0.0,Agricultural,Coffee
+14699,South,Huye,Agricultural land on hillside,125.3186,125.3186,100.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+16998,South,Ruhango,Agricultural land on hillside,255.0613,255.06128,21.0,21.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+26335,West,Nyabihu,Agricultural land on hillside,353.9053,353.90527,95.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Climbing bean
+10323,South,Nyanza,Agricultural land on hillside,1975.4,1975.3999,30.0,30.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+27944,West,Ngororero,Agricultural land on hillside,1288.45,1288.4503,20.0,20.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+15094,South,Huye,Agricultural land in marshland,491.6542,491.65418,50.0,90.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+33527,North,Rulindo,Agricultural land on hillside,871.4792,871.47925,70.0,70.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+22290,South,Kamonyi,Mixed,2194.431,2194.4312,30.0,80.0,2.0,0.0,1.0,0.0,Agricultural,Maize
+36175,North,Musanze,Agricultural land on hillside,1127.059,1127.0588,69.0,69.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+53581,East,Bugesera,Agricultural land on hillside,1172.743,1172.7432,15.0,30.0,5.0,0.0,1.0,0.0,Agricultural,Sorghum
+17853,South,Ruhango,Agricultural land on hillside,285.6504,285.65039,50.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Carrot
+4652,East,Kayonza,Large Scale Farmer/LSF,110099.6,110099.57,11.0,20.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+16692,South,Nyamagabe,Mixed,657.5818,657.58179,25.0,10.0,1.0,1.0,0.0,0.0,Agricultural,Taro
+21901,South,Kamonyi,Agricultural land on hillside,885.6575,885.65747,30.0,30.0,5.0,1.0,0.0,0.0,Agricultural,Climbing bean
+17098,South,Ruhango,Agricultural land on hillside,756.7361,756.73608,50.0,40.0,3.0,1.0,1.0,0.0,Agricultural,Taro
+30284,West,Rusizi,Agricultural land on hillside,1747.022,1747.0219,15.0,30.0,5.0,1.0,1.0,0.0,Agricultural,Climbing bean
+15803,South,Nyamagabe,Agricultural land on hillside,264.8936,264.89355,50.0,60.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+14648,South,Huye,Agricultural land on hillside,2145.619,2145.6194,7.0,7.0,4.0,1.0,0.0,0.0,Agricultural,Banana for beer
+44754,East,Gatsibo,Agricultural land on hillside,315.3835,315.38355,60.0,60.0,3.0,0.0,1.0,0.0,Agricultural,Bush bean
+20515,South,Kamonyi,Agricultural land on hillside,465.1621,465.16211,100.0,139.0,2.0,0.0,0.0,0.0,Agricultural,Banana for beer
+20781,South,Kamonyi,Agricultural land on hillside,310.9023,310.90234,40.0,60.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+43775,East,Gatsibo,Agricultural land on hillside,7628.394,7628.3936,10.0,10.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+3724,East,Nyagatare,Large Scale Farmer/LSF,464216.7,18826.178,99.0,99.0,1.0,1.0,1.0,0.0,Agricultural,Maize
+23180,West,Karongi,Agricultural land on hillside,513.5288,513.52881,10.0,10.0,4.0,1.0,0.0,0.0,Agricultural,Soybean
+53901,East,Bugesera,Agricultural land on hillside,678.2944,678.29443,10.0,10.0,4.0,0.0,1.0,0.0,Agricultural,Maize
+53043,East,Bugesera,Agricultural land on hillside,1521.532,1521.532,49.0,49.0,1.0,0.0,0.0,0.0,Agricultural,Banana for beer
+27399,West,Ngororero,Agricultural land on hillside,1143.072,1143.0715,10.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Soybean
+8170,Kigali,Kicukiro,Agricultural land on hillside,1302.544,1302.5444,44.0,44.0,5.0,1.0,0.0,0.0,Agricultural,Cassava
+16354,South,Nyamagabe,Agricultural land on hillside,237.1114,237.11145,40.0,70.0,4.0,1.0,0.0,0.0,Agricultural,Climbing bean
+36600,North,Musanze,Mixed,219.8181,219.81812,25.0,60.0,4.0,1.0,0.0,0.0,Agricultural,Climbing bean
+19651,South,Muhanga,Agricultural land on hillside,782.9678,782.96777,31.0,31.0,5.0,1.0,1.0,0.0,Agricultural,Banana for beer
+3606,East,Nyagatare,Large Scale Farmer/LSF,28680.79,28680.795,70.0,70.0,3.0,1.0,1.0,0.0,Agricultural,Avocado
+31728,West,Nyamasheke,Agricultural land on hillside,2111.251,2111.2512,20.0,30.0,5.0,1.0,1.0,0.0,Agricultural,Climbing bean
+29312,West,Rusizi,Agricultural land on hillside,1150.937,1150.9371,25.0,25.0,4.0,0.0,1.0,0.0,Agricultural,Banana for beer
+35442,North,Gakenke,Agricultural land in marshland,1185.516,1185.5161,30.0,30.0,1.0,1.0,1.0,0.0,Agricultural,Cooking banana
+419,South,Nyanza,Large Scale Farmer/LSF,1315575.0,38311.485,90.0,90.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+24678,West,Rutsiro,Agricultural land on hillside,621.7239,621.72388,6.0,6.0,1.0,1.0,1.0,0.0,Agricultural,Dessert banana
+29779,West,Rusizi,Agricultural land on hillside,615.5671,615.56714,95.0,95.0,3.0,0.0,0.0,0.0,Agricultural,Cassava
+36002,North,Musanze,Agricultural land on hillside,575.3987,575.39868,95.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Climbing bean
+46385,East,Kayonza,Agricultural land on hillside,5367.149,5367.1489,95.0,95.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+20855,South,Kamonyi,Agricultural land on hillside,750.4934,750.49341,6.0,10.0,3.0,0.0,0.0,0.0,Agricultural,Maize
+19728,South,Muhanga,Agricultural land on hillside,730.6946,730.69458,20.0,20.0,4.0,1.0,1.0,0.0,Agricultural,Climbing bean
+3184,East,Rwamagana,Large Scale Farmer/LSF,13090.63,13090.633,80.0,80.0,2.0,1.0,1.0,0.0,Agricultural,Avocado
+53032,East,Bugesera,Agricultural land on hillside,938.2178,938.21777,30.0,50.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+22749,West,Karongi,Agricultural land on hillside,971.8857,971.88574,35.0,40.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+35755,North,Musanze,Agricultural land on hillside,879.2473,879.24731,100.0,100.0,1.0,1.0,1.0,1.0,Agricultural,Maize
+23486,West,Karongi,Agricultural land on hillside,2788.302,2788.3024,15.0,15.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+15715,South,Nyamagabe,Agricultural land on hillside,3457.326,3457.3256,10.0,10.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+35957,North,Musanze,Agricultural land on hillside,1737.559,1737.5591,20.0,50.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+51447,East,Ngoma,Agricultural land on hillside,2951.603,2951.6028,98.0,98.0,1.0,0.0,0.0,0.0,Agricultural,Cassava
+7262,Kigali,Gasabo,Agricultural land on hillside,1328.968,1328.968,25.0,40.0,3.0,0.0,0.0,0.0,Agricultural,Maize
+10764,South,Nyanza,Agricultural land in marshland,228.408,228.40796,80.0,80.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+19963,South,Muhanga,Agricultural land on hillside,2195.143,2195.1426,20.0,20.0,4.0,1.0,1.0,0.0,Agricultural,Cooking banana
+28704,West,Ngororero,Agricultural land on hillside,16142.02,16142.019,25.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Irish potato
+11997,South,Gisagara,Agricultural land on hillside,715.9053,715.90527,11.0,11.0,4.0,1.0,1.0,0.0,Agricultural,Dessert banana
+40896,East,Rwamagana,Agricultural land on hillside,966.6636,966.66357,10.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Taro
+18908,South,Muhanga,Agricultural land on hillside,515.1682,515.16821,97.0,97.0,1.0,1.0,0.0,0.0,Agricultural,Cassava
+53920,East,Bugesera,Agricultural land on hillside,1872.963,1872.9626,9.0,85.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+18469,South,Ruhango,Mixed,1232.236,1232.2356,12.0,55.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+12498,South,Gisagara,Agricultural land on hillside,433.9961,433.99609,30.0,30.0,1.0,1.0,0.0,0.0,Agricultural,Bush bean
+43423,East,Nyagatare,Mixed,396.8538,396.85376,51.0,100.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+35879,North,Musanze,Agricultural land on hillside,1685.05,1685.05,10.0,15.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+39388,North,Gicumbi,Agricultural land on hillside,1043.463,1043.4626,20.0,20.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+17832,South,Ruhango,Agricultural land on hillside,518.8796,518.87964,25.0,25.0,3.0,1.0,0.0,0.0,Agricultural,Soybean
+2971,East,Rwamagana,Large Scale Farmer/LSF,1385101.0,11742.004,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+11752,South,Gisagara,Agricultural land on hillside,791.2104,791.21045,28.0,28.0,2.0,0.0,1.0,0.0,Agricultural,Dessert banana
+9529,South,Nyanza,Agricultural land on hillside,1234.808,1234.8079,70.0,80.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+33540,North,Rulindo,Agricultural land on hillside,908.0051,908.00513,60.0,85.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+44844,East,Gatsibo,Agricultural land on hillside,428.1755,428.17554,11.0,11.0,2.0,0.0,1.0,0.0,Agricultural,Dessert banana
+13419,South,Nyaruguru,Agricultural land on hillside,397.0804,397.08044,30.0,20.0,1.0,1.0,0.0,0.0,Agricultural,Sweet potato
+51319,East,Ngoma,Agricultural land on hillside,338.6921,338.69214,100.0,105.0,3.0,0.0,1.0,0.0,Agricultural,Cooking banana
+20323,South,Muhanga,Mixed,594.9624,594.9624,28.0,80.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+8685,Kigali,Kicukiro,Agricultural land on hillside,4872.504,4872.5039,30.0,50.0,5.0,0.0,1.0,0.0,Agricultural,Bush bean
+20155,South,Muhanga,Agricultural land in marshland,2137.381,2137.3806,57.0,57.0,2.0,0.0,0.0,0.0,Agricultural,Cooking banana
+29122,West,Ngororero,Mixed,474.5763,474.57629,30.0,20.0,3.0,1.0,1.0,0.0,Agricultural,Sweet potato
+51209,East,Ngoma,Agricultural land on hillside,1839.284,1839.2839,100.0,104.0,2.0,1.0,1.0,0.0,Agricultural,Coffee
+41878,East,Nyagatare,Agricultural land on hillside,15153.19,15153.185,73.0,73.0,1.0,1.0,1.0,0.0,Agricultural,Banana for beer
+14050,South,Huye,Agricultural land on hillside,255.7781,255.77808,74.0,74.0,1.0,0.0,0.0,0.0,Agricultural,Cooking banana
+2045,South,Kamonyi,Large Scale Farmer/LSF,562795.2,929.04175,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+15123,South,Huye,Agricultural land in marshland,545.339,545.33899,69.0,69.0,3.0,1.0,0.0,0.0,Agricultural,Cooking banana
+6134,Kigali,Nyarugenge,Agricultural land on hillside,2103.473,2103.4729,30.0,10.0,1.0,1.0,1.0,0.0,Agricultural,Taro
+33606,North,Rulindo,Agricultural land on hillside,1547.091,1547.0906,67.0,67.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+36012,North,Musanze,Agricultural land on hillside,477.3501,477.3501,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Eggplant
+1136,South,Huye,Large Scale Farmer/LSF,530229.4,12840.469,97.0,97.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+9524,South,Nyanza,Agricultural land on hillside,2434.432,2434.4324,59.0,100.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+37851,North,Burera,Agricultural land in marshland,116.33269200000001,116.0933197,95.0,95.0,1.0,1.0,0.0,0.0,Agricultural,Maize
+45694,East,Kayonza,Agricultural land on hillside,12843.54,12843.538,35.0,35.0,3.0,0.0,0.0,0.0,Agricultural,Irish potato
+4983,East,Kirehe,Large Scale Farmer/LSF,4570312.0,106470.76,85.0,85.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+17211,South,Ruhango,Agricultural land on hillside,244.7703,244.77026,100.0,171.0,1.0,1.0,0.0,0.0,Agricultural,Cassava
+39713,North,Gicumbi,Mixed,387.9326,387.93262,20.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Irish potato
+42631,East,Nyagatare,Agricultural land on hillside,3241.636,3241.6362,50.0,70.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+2036,South,Kamonyi,Large Scale Farmer/LSF,202804.1,27596.338,99.0,99.0,1.0,1.0,1.0,1.0,Agricultural,Soybean
+11506,South,Gisagara,Agricultural land on hillside,2335.294,2335.2942,25.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Taro
+15613,South,Nyamagabe,Agricultural land on hillside,1408.341,1408.3411,80.0,80.0,2.0,1.0,0.0,1.0,Agricultural,Climbing bean
+30888,West,Rusizi,Mixed,226.0107,226.01074,60.0,60.0,1.0,0.0,1.0,0.0,Agricultural,Yams
+3771,East,Nyagatare,Large Scale Farmer/LSF,2326612.0,153888.6298999998,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+1224,South,Huye,Large Scale Farmer/LSF,388592.2,10684.683,95.0,95.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+33537,North,Rulindo,Agricultural land on hillside,908.0051,908.00513,37.0,37.0,4.0,1.0,1.0,0.0,Agricultural,Dessert banana
+8034,Kigali,Gasabo,Mixed,737.3706,737.3706,50.0,40.0,3.0,1.0,1.0,0.0,Agricultural,Taro
+54103,East,Bugesera,Mixed,1461.896,1461.8965,47.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Sorghum
+42976,East,Nyagatare,Rangeland,3728.159,3728.1587,95.0,90.0,2.0,0.0,0.0,0.0,Agricultural,Sorghum
+4226,East,Gatsibo,Large Scale Farmer/LSF,19002.68,19002.684,18.0,40.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+51569,East,Ngoma,Agricultural land on hillside,2093.996,2093.9956,2.0,2.0,4.0,0.0,1.0,0.0,Agricultural,Dessert banana
+28279,West,Ngororero,Agricultural land on hillside,419.7024,419.70239,40.0,40.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+14073,South,Huye,Agricultural land on hillside,699.8823,699.88232,75.0,90.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+29331,West,Rusizi,Agricultural land on hillside,1251.895,1251.8945,100.0,100.0,3.0,0.0,1.0,0.0,Agricultural,Bush bean
+13778,South,Nyaruguru,Mixed,457.5177,457.5177,71.0,71.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+20372,South,Kamonyi,Agricultural land on hillside,659.4578,659.45776,13.0,40.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+1093,South,Nyaruguru,Large Scale Farmer/LSF,9027.046,9027.0459,58.0,58.0,1.0,1.0,0.0,1.0,Agricultural,Dessert banana
+21645,South,Kamonyi,Agricultural land on hillside,691.5354,691.5354,36.0,36.0,2.0,0.0,0.0,0.0,Agricultural,Cassava
+18494,South,Muhanga,Agricultural land on hillside,856.0925,856.09253,50.0,50.0,2.0,0.0,0.0,0.0,Agricultural,Banana for beer
+1971,South,Kamonyi,Large Scale Farmer/LSF,1004747.0,29015.292,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+29120,West,Ngororero,Mixed,474.5763,474.57629,23.0,23.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+38879,North,Gicumbi,Agricultural land on hillside,298.0103,298.01025,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Sweet potato
+7891,Kigali,Gasabo,Agricultural land in marshland,395.9736,395.97363,45.0,45.0,1.0,0.0,0.0,0.0,Agricultural,Bush bean
+45850,East,Kayonza,Agricultural land on hillside,1473.269,1473.2688,15.0,30.0,2.0,0.0,0.0,0.0,Agricultural,Climbing bean
+52324,East,Bugesera,Agricultural land on hillside,974.1074,974.10742,90.0,100.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+32760,North,Rulindo,Agricultural land on hillside,439.2043,439.20435,25.0,35.0,4.0,1.0,0.0,0.0,Agricultural,Bush bean
+28546,West,Ngororero,Agricultural land on hillside,935.6802,935.68018,80.0,80.0,1.0,1.0,1.0,0.0,Agricultural,Maize
+50552,East,Ngoma,Agricultural land on hillside,1698.157,1698.1575,20.0,20.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+5256,East,Ngoma,Large Scale Farmer/LSF,1118777.0,8628.2466,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+2461,North,Gakenke,Large Scale Farmer/LSF,528046.5,35558.191,95.0,95.0,1.0,1.0,1.0,1.0,Agricultural,Maize
+14934,South,Huye,Agricultural land on hillside,834.7103,834.71033,100.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+49382,East,Kirehe,Agricultural land on hillside,553.1882,553.18823,90.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+33450,North,Rulindo,Agricultural land on hillside,141.3206,141.32056,95.0,90.0,3.0,1.0,0.0,0.0,Agricultural,Climbing bean
+5681,East,Bugesera,Large Scale Farmer/LSF,559842.4,153888.6298999998,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+13696,South,Nyaruguru,Mixed,569.2922,569.29224,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+47293,East,Kayonza,Mixed,471.3313,471.3313,60.0,60.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+48563,East,Kirehe,Agricultural land on hillside,3653.631,3653.6309,15.0,30.0,3.0,0.0,0.0,0.0,Agricultural,Climbing bean
+51035,East,Ngoma,Agricultural land on hillside,3464.47,3464.47,20.0,20.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+35107,North,Gakenke,Agricultural land on hillside,417.3645,417.3645,100.0,171.0,2.0,1.0,0.0,0.0,Agricultural,Banana for beer
+43387,East,Nyagatare,Mixed,495.1782,495.17822,98.0,98.0,3.0,0.0,1.0,0.0,Agricultural,Cooking banana
+5948,East,Bugesera,Large Scale Farmer/LSF,18220.79,18220.791,80.0,80.0,2.0,0.0,1.0,0.0,Agricultural,Bush bean
+13158,South,Nyaruguru,Agricultural land on hillside,1887.708,1887.7083,40.0,40.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+21074,South,Kamonyi,Agricultural land on hillside,675.8323,675.83227,44.0,44.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+8477,Kigali,Kicukiro,Agricultural land on hillside,1320.047,1320.0474,40.0,95.0,4.0,0.0,0.0,0.0,Agricultural,Bush bean
+8950,South,Nyanza,Agricultural land on hillside,1755.477,1755.4771,35.0,35.0,1.0,0.0,0.0,0.0,Agricultural,Cooking banana
+45683,East,Kayonza,Agricultural land on hillside,1019.068,1019.0679,30.0,30.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+40782,East,Rwamagana,Agricultural land on hillside,332.1138,332.11377,50.0,60.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+4890,East,Kirehe,Large Scale Farmer/LSF,1246073.0,41184.072,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+27798,West,Ngororero,Agricultural land on hillside,856.472,856.47205,100.0,100.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+36777,North,Burera,Agricultural land on hillside,510.4854,510.48535,100.0,171.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+31233,West,Nyamasheke,Agricultural land on hillside,168.8586,168.85864,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+42269,East,Nyagatare,Agricultural land on hillside,908.803,908.80298,70.0,70.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+21212,South,Kamonyi,Agricultural land on hillside,5729.932,5729.9319,12.0,50.0,4.0,0.0,1.0,0.0,Agricultural,Maize
+32600,North,Rulindo,Agricultural land on hillside,1440.636,1440.6362,20.0,20.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+4939,East,Kirehe,Large Scale Farmer/LSF,1269751.0,108730.59,95.0,95.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+37329,North,Burera,Agricultural land on hillside,568.248,568.24805,19.0,19.0,3.0,1.0,0.0,0.0,Agricultural,Cooking banana
+16252,South,Nyamagabe,Agricultural land on hillside,722.9712,722.97119,22.0,22.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+13443,South,Nyaruguru,Agricultural land on hillside,2673.201,2673.2013,75.0,80.0,2.0,1.0,1.0,0.0,Agricultural,Climbing bean
+22788,West,Karongi,Agricultural land on hillside,1556.749,1556.7494,28.0,28.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+28521,West,Ngororero,Agricultural land on hillside,1867.922,1867.9216,10.0,10.0,4.0,0.0,0.0,0.0,Agricultural,Pea
+25463,West,Rutsiro,Mixed,639.7925,639.79248,20.0,20.0,4.0,0.0,0.0,0.0,Agricultural,Maize
+4554,East,Kayonza,Large Scale Farmer/LSF,842.1387,842.13867,60.0,60.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+29622,West,Rusizi,Agricultural land on hillside,1320.458,1320.4576,87.0,87.0,1.0,0.0,1.0,0.0,Agricultural,Banana for beer
+21197,South,Kamonyi,Agricultural land on hillside,923.7942,923.79419,15.0,15.0,4.0,1.0,1.0,0.0,Agricultural,Pea
+40485,East,Rwamagana,Agricultural land on hillside,6912.903,6912.9033,82.0,82.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+52817,East,Bugesera,Agricultural land on hillside,3903.52,3903.5203,40.0,60.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+42805,East,Nyagatare,Agricultural land on hillside,332.8875,332.88745,9.0,9.0,3.0,1.0,1.0,0.0,Agricultural,Dessert banana
+42138,East,Nyagatare,Agricultural land on hillside,712.5674,712.56738,29.0,29.0,3.0,0.0,1.0,0.0,Agricultural,Cooking banana
+5242,East,Ngoma,Large Scale Farmer/LSF,1118777.0,48396.593,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+42997,East,Nyagatare,Rangeland,9222.691,9222.6912,11.0,15.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+42059,East,Nyagatare,Agricultural land on hillside,3786.901,3786.9006,6.0,6.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+24918,West,Rutsiro,Agricultural land on hillside,394.5759,394.57593,35.0,50.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+2331,North,Rulindo,Large Scale Farmer/LSF,9956.418,9956.4185,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Irish potato
+12335,South,Gisagara,Agricultural land on hillside,1671.56,1671.5601,15.0,15.0,2.0,1.0,1.0,0.0,Agricultural,Sun flower
+17924,South,Ruhango,Agricultural land on hillside,1128.163,1128.1628,70.0,95.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+8661,Kigali,Kicukiro,Agricultural land on hillside,735.0137,735.01367,30.0,35.0,4.0,0.0,1.0,0.0,Agricultural,Sweet pepper
+41910,East,Nyagatare,Agricultural land on hillside,1036.447,1036.447,5.0,5.0,2.0,1.0,0.0,0.0,Agricultural,Banana for beer
+29512,West,Rusizi,Agricultural land on hillside,2149.184,2149.1836,3.0,3.0,4.0,1.0,1.0,0.0,Agricultural,Banana for beer
+29054,West,Ngororero,Mixed,803.4894,803.48938,10.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Cooking banana
+22959,West,Karongi,Agricultural land on hillside,3258.409,3258.4087,35.0,45.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+26606,West,Nyabihu,Agricultural land on hillside,181.1337,181.13367,90.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+39061,North,Gicumbi,Agricultural land on hillside,690.1755,690.17554,26.0,26.0,4.0,0.0,0.0,0.0,Agricultural,Banana for beer
+34509,North,Gakenke,Agricultural land on hillside,2685.393,2685.3926,15.0,15.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+16744,South,Nyamagabe,Mixed,1916.914,1916.9143,40.0,100.0,3.0,1.0,1.0,0.0,Agricultural,Soybean
+45370,East,Gatsibo,Rangeland,8827.7,8827.6997,30.0,50.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+40457,East,Rwamagana,Agricultural land on hillside,2371.036,2371.0364,63.0,63.0,4.0,1.0,0.0,0.0,Agricultural,Banana for beer
+6531,Kigali,Nyarugenge,Agricultural land in marshland,1330.117,1330.1174,80.0,80.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+27025,West,Nyabihu,Agricultural land on hillside,484.7261,484.72607,39.0,39.0,1.0,1.0,0.0,0.0,Agricultural,Banana for beer
+5726,East,Bugesera,Large Scale Farmer/LSF,1869151.0,59006.404,90.0,90.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+33159,North,Rulindo,Agricultural land on hillside,245.1887,245.18872,56.0,56.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+53846,East,Bugesera,Agricultural land on hillside,1451.886,1451.8865,10.0,15.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+45676,East,Kayonza,Agricultural land on hillside,8712.975,8712.9746,15.0,15.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+1967,South,Kamonyi,Large Scale Farmer/LSF,1004747.0,6779.0811,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+25566,West,Rubavu,Agricultural land on hillside,303.1417,303.14172,90.0,90.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+35467,North,Gakenke,Agricultural land in marshland,2642.665,2642.665,10.0,10.0,4.0,1.0,0.0,0.0,Agricultural,Climbing bean
+12611,South,Gisagara,Agricultural land in marshland,1091.672,1091.6724,25.0,20.0,2.0,1.0,1.0,0.0,Agricultural,Taro
+41051,East,Rwamagana,Agricultural land on hillside,217.0786,217.07861,47.0,80.0,2.0,0.0,1.0,0.0,Agricultural,Maize
+9023,South,Nyanza,Agricultural land on hillside,1659.842,1659.842,20.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Sweet potato
+42843,East,Nyagatare,Agricultural land in marshland,5932.917,5932.9175,85.0,97.0,1.0,1.0,1.0,0.0,Agricultural,Maize
+19577,South,Muhanga,Agricultural land on hillside,986.1995,986.19946,81.0,81.0,2.0,1.0,0.0,0.0,Agricultural,Cooking banana
+28545,West,Ngororero,Agricultural land on hillside,2708.037,2708.037,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Maize
+42082,East,Nyagatare,Agricultural land on hillside,1453.49,1453.49,77.0,77.0,3.0,1.0,1.0,0.0,Agricultural,Dessert banana
+6042,East,Bugesera,Large Scale Farmer/LSF,3349.001,3349.0012,40.0,40.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+6013,East,Bugesera,Large Scale Farmer/LSF,4731.648,4731.6487,19.0,19.0,4.0,1.0,1.0,0.0,Agricultural,Banana for beer
+25644,West,Rubavu,Agricultural land on hillside,1588.164,1588.1638,98.0,98.0,1.0,1.0,0.0,0.0,Agricultural,Maize
+39855,East,Rwamagana,Agricultural land on hillside,1512.411,1512.4106,20.0,20.0,4.0,1.0,1.0,0.0,Agricultural,Groundnut
+11409,South,Gisagara,Agricultural land on hillside,417.1958,417.1958,15.0,15.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+51879,East,Ngoma,Mixed,886.3899,886.38989,28.0,28.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+34027,North,Gakenke,Agricultural land on hillside,1230.637,1230.637,25.0,25.0,4.0,1.0,0.0,0.0,Agricultural,Maize
+48399,East,Kirehe,Agricultural land on hillside,6358.749,6358.749,41.0,41.0,2.0,0.0,0.0,0.0,Agricultural,Cassava
+48542,East,Kirehe,Agricultural land on hillside,669.9023,669.90234,37.0,37.0,2.0,0.0,0.0,0.0,Agricultural,Cassava
+45514,East,Gatsibo,Mixed,860.343,860.34302,15.0,10.0,2.0,0.0,0.0,0.0,Agricultural,Taro
+52303,East,Bugesera,Agricultural land on hillside,698.342,698.34204,82.0,98.0,1.0,0.0,1.0,0.0,Agricultural,Bush bean
+49245,East,Kirehe,Agricultural land on hillside,11649.85,11649.853,40.0,50.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+20963,South,Kamonyi,Agricultural land on hillside,911.0632,911.06323,47.0,47.0,3.0,1.0,1.0,0.0,Agricultural,Soybean
+11976,South,Gisagara,Agricultural land on hillside,280.6492,280.64917,90.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+44497,East,Gatsibo,Agricultural land on hillside,435.7615,435.76148,40.0,70.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+50254,East,Ngoma,Agricultural land on hillside,5889.966,5889.9661,4.0,4.0,2.0,0.0,1.0,0.0,Agricultural,Banana for beer
+6171,Kigali,Nyarugenge,Agricultural land on hillside,1252.466,1252.4656,40.0,20.0,3.0,1.0,0.0,0.0,Agricultural,Taro
+25261,West,Rutsiro,Agricultural land on hillside,2554.662,2554.6616,10.0,10.0,3.0,1.0,0.0,0.0,Agricultural,Pea
+14984,South,Huye,Agricultural land on hillside,1118.884,1118.884,70.0,70.0,4.0,1.0,0.0,0.0,Agricultural,Soybean
+32033,West,Nyamasheke,Agricultural land on hillside,116.33269200000001,116.20837,80.0,80.0,1.0,1.0,0.0,0.0,Agricultural,Cassava
+41237,East,Rwamagana,Agricultural land on hillside,502.7419,502.74194,100.0,171.0,1.0,1.0,1.0,0.0,Agricultural,Banana for beer
+21647,South,Kamonyi,Agricultural land on hillside,692.7463,692.74634,10.0,10.0,4.0,0.0,0.0,0.0,Agricultural,Soybean
+24486,West,Rutsiro,Agricultural land on hillside,2443.289,2443.2889,23.0,23.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+44065,East,Gatsibo,Agricultural land on hillside,1234.241,1234.2415,50.0,50.0,4.0,0.0,1.0,0.0,Agricultural,Bush bean
+35345,North,Gakenke,Agricultural land on hillside,4509.936,4509.9355,10.0,10.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+46360,East,Kayonza,Agricultural land on hillside,3820.186,3820.1858,60.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+20618,South,Kamonyi,Agricultural land on hillside,584.4197,584.41968,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Soybean
+12470,South,Gisagara,Agricultural land on hillside,1080.369,1080.3689,31.0,31.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+25675,West,Rubavu,Agricultural land on hillside,1366.374,1366.3739,15.0,15.0,2.0,1.0,0.0,0.0,Agricultural,Irish potato
+51047,East,Ngoma,Agricultural land on hillside,2161.183,2161.1831,91.0,91.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+47023,East,Kayonza,Agricultural land in marshland,3718.375,3718.3748,50.0,90.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+34529,North,Gakenke,Agricultural land on hillside,555.0559,555.05591,100.0,162.0,5.0,1.0,0.0,0.0,Agricultural,Banana for beer
+23582,West,Karongi,Agricultural land on hillside,424.6227,424.62268,30.0,35.0,4.0,1.0,0.0,0.0,Agricultural,Maize
+40748,East,Rwamagana,Agricultural land on hillside,1044.005,1044.0046,10.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Dessert banana
+10671,South,Nyanza,Agricultural land on hillside,961.7695,961.76953,55.0,100.0,2.0,0.0,1.0,0.0,Agricultural,Bush bean
+535,South,Nyanza,Large Scale Farmer/LSF,190374.6,31455.917,85.0,85.0,1.0,1.0,0.0,1.0,Agricultural,Avocado
+29634,West,Rusizi,Agricultural land on hillside,883.7278,883.72778,100.0,100.0,5.0,1.0,1.0,0.0,Agricultural,Cassava
+14745,South,Huye,Agricultural land on hillside,1171.596,1171.5959,7.0,7.0,3.0,0.0,0.0,0.0,Agricultural,Cooking banana
+39398,North,Gicumbi,Agricultural land on hillside,660.2859,660.28589,95.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Climbing bean
+8541,Kigali,Kicukiro,Agricultural land on hillside,1928.351,1928.3513,70.0,80.0,2.0,0.0,1.0,0.0,Agricultural,Bush bean
+38251,North,Gicumbi,Agricultural land on hillside,953.3687,953.36865,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Climbing bean
+45043,East,Gatsibo,Agricultural land on hillside,456.0293,456.0293,90.0,80.0,1.0,0.0,0.0,0.0,Agricultural,Sweet potato
+26058,West,Rubavu,Agricultural land on hillside,678.0986,678.09863,79.0,79.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+7100,Kigali,Gasabo,Agricultural land on hillside,1033.697,1033.6965,9.0,9.0,1.0,1.0,1.0,0.0,Agricultural,Dessert banana
+10469,South,Nyanza,Agricultural land on hillside,676.374,676.37402,9.0,9.0,4.0,1.0,0.0,0.0,Agricultural,Banana for beer
+50180,East,Ngoma,Agricultural land on hillside,1637.49,1637.4895,26.0,26.0,5.0,1.0,0.0,0.0,Agricultural,Cooking banana
+38655,North,Gicumbi,Agricultural land on hillside,1751.542,1751.5425,18.0,18.0,4.0,1.0,1.0,0.0,Agricultural,Banana for beer
+10662,South,Nyanza,Agricultural land on hillside,968.6597,968.65967,1.0,2.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+26764,West,Nyabihu,Agricultural land on hillside,394.1057,394.10571,60.0,40.0,3.0,1.0,0.0,0.0,Agricultural,Irish potato
+41285,East,Rwamagana,Agricultural land on hillside,873.0989,873.09888,7.0,7.0,5.0,1.0,1.0,0.0,Agricultural,Cooking banana
+148,Kigali,Gasabo,Large Scale Farmer/LSF,2404532.0,18350.371,95.0,95.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+700,South,Gisagara,Large Scale Farmer/LSF,4570312.0,30970.069,95.0,95.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+13059,South,Nyaruguru,Agricultural land on hillside,634.6295,634.62952,40.0,60.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+49542,East,Kirehe,Mixed,243.6643,243.66431,100.0,100.0,1.0,0.0,1.0,0.0,Agricultural,Maize
+25945,West,Rubavu,Agricultural land on hillside,421.077,421.07703,14.0,14.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+22020,South,Kamonyi,Agricultural land on hillside,679.7783,679.77832,25.0,15.0,3.0,1.0,0.0,0.0,Agricultural,Sweet potato
+32967,North,Rulindo,Agricultural land on hillside,746.8442,746.84424,16.0,16.0,3.0,1.0,1.0,0.0,Agricultural,Dessert banana
+23029,West,Karongi,Agricultural land on hillside,791.6322,791.6322,62.0,62.0,2.0,1.0,0.0,0.0,Agricultural,Banana for beer
+15434,South,Nyamagabe,Agricultural land on hillside,155.5483,155.54834,100.0,100.0,1.0,0.0,0.0,0.0,Agricultural,Sweet potato
+25681,West,Rubavu,Agricultural land on hillside,870.0074,870.00745,80.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Garlic
+24943,West,Rutsiro,Agricultural land on hillside,215.6473,215.64734,50.0,50.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+1847,South,Muhanga,Large Scale Farmer/LSF,2003076.0,37138.332,90.0,90.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+14538,South,Huye,Agricultural land on hillside,563.886,563.88599,40.0,55.0,2.0,1.0,0.0,0.0,Agricultural,Sun flower
+47726,East,Kirehe,Agricultural land on hillside,1655.416,1655.416,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+39804,East,Rwamagana,Agricultural land on hillside,1206.476,1206.4758,95.0,85.0,2.0,0.0,1.0,0.0,Agricultural,Sweet potato
+20422,South,Kamonyi,Agricultural land on hillside,1411.102,1411.1018,100.0,170.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+32697,North,Rulindo,Agricultural land on hillside,1006.598,1006.5979,71.0,30.0,4.0,1.0,0.0,0.0,Agricultural,Climbing bean
+29582,West,Rusizi,Agricultural land on hillside,1007.261,1007.2614,50.0,100.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+21257,South,Kamonyi,Agricultural land on hillside,714.9995,714.99951,44.0,44.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+48254,East,Kirehe,Agricultural land on hillside,734.0654,734.06543,47.0,47.0,2.0,1.0,0.0,0.0,Agricultural,Cooking banana
+32599,North,Rulindo,Agricultural land on hillside,1440.636,1440.6362,83.0,83.0,3.0,1.0,1.0,0.0,Agricultural,Dessert banana
+27193,West,Nyabihu,Agricultural land on hillside,930.4617,930.46167,80.0,90.0,3.0,1.0,0.0,0.0,Agricultural,Climbing bean
+6413,Kigali,Nyarugenge,Agricultural land on hillside,3297.173,3297.1726,100.0,113.0,1.0,0.0,1.0,0.0,Agricultural,Banana for beer
+44205,East,Gatsibo,Agricultural land on hillside,1035.386,1035.386,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Bush bean
+30417,West,Rusizi,Agricultural land on hillside,3605.019,3605.0187,18.0,45.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+247,Kigali,Gasabo,Large Scale Farmer/LSF,6794.536,6794.5356,60.0,60.0,3.0,1.0,0.0,0.0,Agricultural,Sweet potato
+46174,East,Kayonza,Agricultural land on hillside,1688.905,1688.905,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+474,South,Nyanza,Large Scale Farmer/LSF,703964.2,85730.496,90.0,90.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+29694,West,Rusizi,Agricultural land on hillside,522.5182,522.51819,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+9652,South,Nyanza,Agricultural land on hillside,2972.474,2972.4741,100.0,111.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+33502,North,Rulindo,Agricultural land on hillside,1170.899,1170.8992,35.0,15.0,4.0,1.0,0.0,0.0,Agricultural,Sweet potato
+52213,East,Bugesera,Agricultural land on hillside,5289.157,5289.1575,15.0,15.0,4.0,1.0,1.0,0.0,Agricultural,Sorghum
+15847,South,Nyamagabe,Agricultural land on hillside,182.7762,182.77624,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+18731,South,Muhanga,Agricultural land on hillside,907.3381,907.33813,17.0,17.0,4.0,1.0,1.0,0.0,Agricultural,Dessert banana
+28811,West,Ngororero,Agricultural land on hillside,486.0974,486.09741,10.0,10.0,4.0,1.0,0.0,0.0,Agricultural,Bush bean
+16778,South,Ruhango,Agricultural land on hillside,337.4355,337.43555,65.0,65.0,2.0,1.0,0.0,0.0,Agricultural,Banana for beer
+27190,West,Nyabihu,Agricultural land on hillside,834.9642,834.96423,15.0,15.0,2.0,1.0,0.0,0.0,Agricultural,Banana for beer
+38173,North,Gicumbi,Agricultural land on hillside,301.7144,301.71436,100.0,97.0,1.0,1.0,1.0,0.0,Agricultural,Climbing bean
+37446,North,Burera,Agricultural land on hillside,660.3135,660.31348,50.0,50.0,2.0,1.0,1.0,0.0,Agricultural,Pea
+31928,West,Nyamasheke,Agricultural land on hillside,948.2076,948.20764,75.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Climbing bean
+42520,East,Nyagatare,Agricultural land on hillside,3271.911,3271.9114,50.0,50.0,4.0,0.0,0.0,0.0,Agricultural,Coffee
+50716,East,Ngoma,Agricultural land on hillside,868.5828,868.58276,30.0,20.0,5.0,1.0,0.0,0.0,Agricultural,Sweet potato
+7999,Kigali,Gasabo,Mixed,268.7773,268.77734,65.0,70.0,3.0,0.0,1.0,0.0,Agricultural,Soybean
+26707,West,Nyabihu,Agricultural land on hillside,2108.087,2108.0874,60.0,65.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+47514,East,Kirehe,Agricultural land on hillside,1896.783,1896.7827,10.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+6150,Kigali,Nyarugenge,Agricultural land on hillside,159.0356,159.03564,91.0,100.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+48915,East,Kirehe,Agricultural land on hillside,4917.65,4917.6497,31.0,31.0,4.0,1.0,1.0,0.0,Agricultural,Cooking banana
+5976,East,Bugesera,Large Scale Farmer/LSF,119655.6,46487.192,100.0,100.0,1.0,0.0,1.0,0.0,Agricultural,Macadamia
+14566,South,Huye,Agricultural land on hillside,919.1213,919.12134,20.0,20.0,3.0,0.0,0.0,0.0,Agricultural,Maize
+9670,South,Nyanza,Agricultural land on hillside,478.4929,478.49292,30.0,30.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+20384,South,Kamonyi,Agricultural land on hillside,961.9778,961.97778,60.0,60.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+3284,East,Nyagatare,Large Scale Farmer/LSF,189479.2,15288.783,100.0,100.0,1.0,0.0,0.0,0.0,Agricultural,Maize
+17530,South,Ruhango,Agricultural land on hillside,594.3872,594.38721,100.0,100.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+40448,East,Rwamagana,Agricultural land on hillside,4721.452,4721.4519,1.0,2.0,3.0,1.0,1.0,0.0,Agricultural,Dessert banana
+47026,East,Kayonza,Agricultural land in marshland,2014.774,2014.7742,35.0,75.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+53558,East,Bugesera,Agricultural land on hillside,4657.469,4657.4685,1.0,2.0,4.0,0.0,0.0,0.0,Agricultural,Dessert banana
+47613,East,Kirehe,Agricultural land on hillside,560.7852,560.78516,50.0,60.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+17031,South,Ruhango,Agricultural land on hillside,804.377,804.37695,66.0,66.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+54062,East,Bugesera,Mixed,757.5264,757.52637,40.0,45.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+50389,East,Ngoma,Agricultural land on hillside,1856.053,1856.0535,10.0,10.0,4.0,1.0,0.0,0.0,Agricultural,Taro
+38987,North,Gicumbi,Agricultural land on hillside,2113.169,2113.1687,50.0,15.0,3.0,1.0,1.0,0.0,Agricultural,Sweet potato
+28402,West,Ngororero,Agricultural land on hillside,895.6614,895.66138,80.0,80.0,2.0,1.0,1.0,0.0,Agricultural,Climbing bean
+48466,East,Kirehe,Agricultural land on hillside,4664.875,4664.8752,59.0,59.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+15670,South,Nyamagabe,Agricultural land on hillside,489.0382,489.03821,70.0,60.0,3.0,1.0,0.0,0.0,Agricultural,Sweet potato
+48488,East,Kirehe,Agricultural land on hillside,273.5745,273.57446,100.0,100.0,2.0,0.0,1.0,0.0,Agricultural,Bush bean
+27821,West,Ngororero,Agricultural land on hillside,125.818,125.81799,19.0,19.0,1.0,1.0,0.0,0.0,Agricultural,Dessert banana
+9898,South,Nyanza,Agricultural land on hillside,630.0723,630.07227,100.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Sweet potato
+42140,East,Nyagatare,Agricultural land on hillside,1413.723,1413.7231,25.0,35.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+40504,East,Rwamagana,Agricultural land on hillside,976.0562,976.05615,82.0,82.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+2044,South,Kamonyi,Large Scale Farmer/LSF,562795.2,32469.84,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+4764,East,Kirehe,Large Scale Farmer/LSF,213280.8,81304.42,10.0,10.0,1.0,0.0,0.0,1.0,Agricultural,Pepper
+28963,West,Ngororero,Agricultural land in marshland,687.5245,687.52454,30.0,30.0,5.0,1.0,0.0,0.0,Agricultural,Maize
+41879,East,Nyagatare,Agricultural land on hillside,34369.69,34369.687,20.0,30.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+45221,East,Gatsibo,Agricultural land on hillside,905.4014,905.40137,60.0,60.0,4.0,1.0,0.0,0.0,Agricultural,Bush bean
+4019,East,Gatsibo,Large Scale Farmer/LSF,267101.8,153888.6298999998,60.0,60.0,2.0,1.0,1.0,1.0,Agricultural,Maize
+38871,North,Gicumbi,Agricultural land on hillside,1166.298,1166.2976,10.0,10.0,2.0,1.0,1.0,0.0,Agricultural,Soybean
+27702,West,Ngororero,Agricultural land on hillside,441.8915,441.89148,100.0,100.0,1.0,1.0,1.0,,Pasture,Napia grass for fodder
+45325,East,Gatsibo,Agricultural land in marshland,928.8035,928.80347,10.0,10.0,2.0,1.0,0.0,0.0,Agricultural,Bush bean
+6616,Kigali,Nyarugenge,Mixed,561.6594,561.65942,81.0,60.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+34074,North,Gakenke,Agricultural land on hillside,352.9685,352.96851,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Climbing bean
+37389,North,Burera,Agricultural land on hillside,116.33269200000001,116.0933197,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Sweet potato
+41286,East,Rwamagana,Agricultural land on hillside,873.0989,873.09888,34.0,34.0,5.0,1.0,1.0,0.0,Agricultural,Banana for beer
+7218,Kigali,Gasabo,Agricultural land on hillside,4189.479,4189.4788,69.0,69.0,4.0,1.0,1.0,0.0,Agricultural,Banana for beer
+35636,North,Gakenke,Mixed,546.0999,546.09985,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Sweet potato
+36693,North,Burera,Agricultural land on hillside,717.9063,717.90625,55.0,65.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+26522,West,Nyabihu,Agricultural land on hillside,1425.603,1425.603,75.0,75.0,2.0,1.0,0.0,0.0,Agricultural,Carrot
+22480,West,Karongi,Agricultural land on hillside,253.8718,253.87183,80.0,80.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+21234,South,Kamonyi,Agricultural land on hillside,336.8296,336.82959,50.0,50.0,3.0,1.0,0.0,0.0,Agricultural,Taro
+39642,North,Gicumbi,Agricultural land in marshland,1198.846,1198.8459,54.0,54.0,2.0,1.0,1.0,0.0,Agricultural,Banana for beer
+35773,North,Musanze,Agricultural land on hillside,448.0627,448.06274,20.0,30.0,3.0,0.0,0.0,0.0,Agricultural,Maize
+41424,East,Rwamagana,Mixed,591.1638,591.16382,60.0,60.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+29148,West,Ngororero,Mixed,1046.765,1046.7653,68.0,68.0,5.0,1.0,1.0,0.0,Agricultural,Banana for beer
+4314,East,Kayonza,Large Scale Farmer/LSF,8870.475,8870.4741,8.0,20.0,4.0,0.0,0.0,0.0,Agricultural,Maize
+49540,East,Kirehe,Mixed,116.33269200000001,116.0933197,40.0,40.0,3.0,0.0,0.0,0.0,Agricultural,Soybean
+26136,West,Rubavu,Agricultural land on hillside,799.4736,799.47363,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Irish potato
+6577,Kigali,Nyarugenge,Agricultural land in marshland,1745.232,1745.2322,100.0,40.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+3971,East,Gatsibo,Large Scale Farmer/LSF,4484239.0,153888.6298999998,98.0,98.0,1.0,0.0,0.0,0.0,Agricultural,Maize
+23177,West,Karongi,Agricultural land on hillside,766.7631,766.76306,40.0,40.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+17404,South,Ruhango,Agricultural land on hillside,392.8633,392.86328,30.0,30.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+47135,East,Kayonza,Rangeland,5526.769,5526.769,10.0,10.0,5.0,0.0,0.0,0.0,Agricultural,Irish potato
+38461,North,Gicumbi,Agricultural land on hillside,1305.922,1305.9221,28.0,28.0,3.0,1.0,0.0,0.0,Agricultural,Cooking banana
+12448,South,Gisagara,Agricultural land on hillside,1130.926,1130.9263,50.0,50.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+5988,East,Bugesera,Large Scale Farmer/LSF,1224.643,1224.6428,15.0,15.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+46393,East,Kayonza,Agricultural land on hillside,24791.63,24791.627,93.0,93.0,1.0,0.0,1.0,0.0,Agricultural,Cassava
+3925,East,Gatsibo,Large Scale Farmer/LSF,149543.5,20794.605,100.0,100.0,1.0,1.0,1.0,,Pasture,Herbaceous
+24951,West,Rutsiro,Agricultural land on hillside,1691.75,1691.7504,2.0,2.0,4.0,1.0,0.0,0.0,Agricultural,Dessert banana
+38758,North,Gicumbi,Agricultural land on hillside,2219.583,2219.583,10.0,10.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+3965,0,Gatsibo,Large Scale Farmer/LSF,4484239.0,38677.649,100.0,100.0,1.0,0.0,0.0,1.0,Agricultural,Maize
+35369,North,Gakenke,Agricultural land on hillside,689.1318,689.13184,31.0,31.0,2.0,1.0,0.0,0.0,Agricultural,Dessert banana
+34801,North,Gakenke,Agricultural land on hillside,762.7668,762.76685,100.0,126.0,2.0,1.0,1.0,0.0,Agricultural,Banana for beer
+2326,North,Rulindo,Large Scale Farmer/LSF,10607.39,10607.39,10.0,10.0,2.0,1.0,1.0,0.0,Agricultural,Pea
+21337,South,Kamonyi,Agricultural land on hillside,852.7302,852.73023,85.0,85.0,1.0,0.0,1.0,0.0,Agricultural,Banana for beer
+20349,South,Muhanga,Mixed,1168.646,1168.6455,25.0,25.0,4.0,1.0,0.0,0.0,Agricultural,Cassava
+3228,East,Rwamagana,Large Scale Farmer/LSF,9122.373,9122.3735,79.0,79.0,1.0,1.0,1.0,0.0,Agricultural,Cooking banana
+6684,Kigali,Nyarugenge,Mixed,5893.732,5893.7322,15.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Sweet potato
+52970,East,Bugesera,Agricultural land on hillside,1570.865,1570.8645,44.0,90.0,2.0,0.0,0.0,0.0,Agricultural,Sorghum
+50077,East,Ngoma,Agricultural land on hillside,502.3677,502.36768,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Sweet potato
+32280,West,Nyamasheke,Agricultural land in marshland,699.4025,699.40247,57.0,50.0,4.0,0.0,1.0,0.0,Agricultural,Maize
+14725,South,Huye,Agricultural land on hillside,328.3108,328.31079,25.0,45.0,3.0,0.0,0.0,0.0,Agricultural,Maize
+38494,North,Gicumbi,Agricultural land on hillside,358.1069,358.10693,90.0,90.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+35373,North,Gakenke,Agricultural land on hillside,2126.513,2126.5134,77.0,77.0,1.0,0.0,0.0,0.0,Agricultural,Coffee
+31749,West,Nyamasheke,Agricultural land on hillside,525.8793,525.87927,100.0,100.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+27369,West,Ngororero,Agricultural land on hillside,838.9901,838.99011,10.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Climbing bean
+29580,West,Rusizi,Agricultural land on hillside,1007.261,1007.2614,94.0,94.0,3.0,0.0,0.0,0.0,Agricultural,Cassava
+44869,East,Gatsibo,Agricultural land on hillside,3144.465,3144.4648,100.0,101.0,3.0,1.0,0.0,0.0,Agricultural,Cooking banana
+23742,West,Karongi,Agricultural land on hillside,803.5366,803.53662,16.0,16.0,3.0,1.0,0.0,0.0,Agricultural,Dessert banana
+3367,East,Nyagatare,Large Scale Farmer/LSF,1330018.0,153888.6298999998,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+31969,West,Nyamasheke,Agricultural land on hillside,823.3625,823.36255,100.0,100.0,5.0,1.0,1.0,0.0,Agricultural,Cassava
+17191,South,Ruhango,Agricultural land on hillside,196.5015,196.50147,55.0,95.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+12468,South,Gisagara,Agricultural land on hillside,920.0149,920.01489,40.0,40.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+18348,South,Ruhango,Agricultural land in marshland,296.7361,296.73608,17.0,17.0,3.0,1.0,0.0,0.0,Agricultural,Dessert banana
+17022,South,Ruhango,Agricultural land on hillside,557.7598,557.75977,50.0,95.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+7779,Kigali,Gasabo,Agricultural land on hillside,263.6536,263.65356,10.0,10.0,3.0,1.0,0.0,0.0,Agricultural,Taro
+606,South,Gisagara,Large Scale Farmer/LSF,152628.5,38008.937,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+30248,West,Rusizi,Agricultural land on hillside,774.9529,774.95288,4.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+54204,East,Bugesera,Mixed,180.6897,180.6897,40.0,65.0,2.0,0.0,1.0,0.0,Agricultural,Maize
+37593,North,Burera,Agricultural land on hillside,214.6714,214.67139,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Climbing bean
+20778,South,Kamonyi,Agricultural land on hillside,991.0637,991.06372,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Cassava
+2795,East,Rwamagana,Large Scale Farmer/LSF,5023.538,5023.5378,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Bush bean
+45398,East,Gatsibo,Mixed,4980.506,4980.5059,15.0,10.0,4.0,1.0,0.0,0.0,Agricultural,Taro
+37252,North,Burera,Agricultural land on hillside,424.8374,424.8374,90.0,90.0,1.0,1.0,0.0,1.0,Agricultural,Climbing bean
+39894,East,Rwamagana,Agricultural land on hillside,116.33269200000001,116.0933197,100.0,100.0,1.0,0.0,0.0,0.0,Agricultural,Maize
+31342,West,Nyamasheke,Agricultural land on hillside,340.4531,340.45313,96.0,96.0,1.0,0.0,0.0,0.0,Agricultural,Banana for beer
+6512,Kigali,Nyarugenge,Agricultural land on hillside,1948.428,1948.428,25.0,35.0,5.0,1.0,1.0,0.0,Agricultural,Maize
+39889,East,Rwamagana,Agricultural land on hillside,2535.89,2535.8899,26.0,85.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+8434,Kigali,Kicukiro,Agricultural land on hillside,1081.342,1081.3418,35.0,45.0,4.0,0.0,1.0,0.0,Agricultural,Bush bean
+34973,North,Gakenke,Agricultural land on hillside,2382.316,2382.3159,1.0,2.0,2.0,1.0,1.0,0.0,Agricultural,Dessert banana
+43938,East,Gatsibo,Agricultural land on hillside,427.106,427.10596,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Sun flower
+50724,East,Ngoma,Agricultural land on hillside,530.8643,530.86426,93.0,93.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+7233,Kigali,Gasabo,Agricultural land on hillside,533.5315,533.53149,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+38966,North,Gicumbi,Agricultural land on hillside,615.3191,615.31909,11.0,11.0,2.0,1.0,0.0,0.0,Agricultural,Dessert banana
+53587,East,Bugesera,Agricultural land on hillside,538.8479,538.8479,40.0,40.0,1.0,0.0,0.0,0.0,Agricultural,Bush bean
+52207,East,Bugesera,Agricultural land on hillside,21956.71,21956.71,10.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Taro
+4061,East,Gatsibo,Large Scale Farmer/LSF,4570312.0,153888.6298999998,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+20956,South,Kamonyi,Agricultural land on hillside,813.8696,813.86963,92.0,92.0,3.0,0.0,1.0,0.0,Agricultural,Cassava
+34405,North,Gakenke,Agricultural land on hillside,451.1482,451.14819,74.0,70.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+39666,North,Gicumbi,Mixed,624.6941,624.69409,30.0,30.0,2.0,1.0,1.0,0.0,Agricultural,Pea
+238,Kigali,Gasabo,Large Scale Farmer/LSF,21546.86,1425.9158,100.0,100.0,1.0,1.0,0.0,0.0,Pasture,Napia grass for fodder
+40555,East,Rwamagana,Agricultural land on hillside,3840.568,3840.5684,35.0,60.0,3.0,0.0,0.0,0.0,Agricultural,Maize
+3407,East,Nyagatare,Large Scale Farmer/LSF,4462846.0,54033.336,99.0,99.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+43494,East,Gatsibo,Agricultural land on hillside,2546.865,2546.865,60.0,80.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+44726,East,Gatsibo,Agricultural land on hillside,979.5964,979.59644,70.0,70.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+47323,East,Kirehe,Agricultural land on hillside,2448.734,2448.7341,70.0,70.0,3.0,1.0,0.0,0.0,Agricultural,Sorghum
+27031,West,Nyabihu,Agricultural land on hillside,338.5253,338.52527,100.0,80.0,2.0,0.0,1.0,0.0,Agricultural,Irish potato
+12376,South,Gisagara,Agricultural land on hillside,4662.103,4662.1033,73.0,73.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+5888,East,Bugesera,Large Scale Farmer/LSF,147612.6,147612.59,75.0,75.0,1.0,0.0,0.0,0.0,Pasture,Other fodder crop (specify)
+8858,Kigali,Kicukiro,Mixed,3663.52,3663.5198,40.0,100.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+50338,East,Ngoma,Agricultural land on hillside,1980.227,1980.2266,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Irish potato
+26353,West,Nyabihu,Agricultural land on hillside,559.8428,559.84277,60.0,25.0,3.0,1.0,1.0,0.0,Agricultural,Sweet potato
+52420,East,Bugesera,Agricultural land on hillside,1147.367,1147.3672,35.0,60.0,4.0,1.0,0.0,0.0,Agricultural,Maize
+43563,East,Gatsibo,Agricultural land on hillside,1251.685,1251.6851,94.0,94.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+25664,West,Rubavu,Agricultural land on hillside,1296.782,1296.7822,100.0,98.0,1.0,1.0,1.0,0.0,Agricultural,Climbing bean
+44324,East,Gatsibo,Agricultural land on hillside,3610.716,3610.7158,20.0,20.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+30116,West,Rusizi,Agricultural land on hillside,754.6898,754.68982,38.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+24843,West,Rutsiro,Agricultural land on hillside,17041.34,17041.343,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Tea
+5238,East,Ngoma,Large Scale Farmer/LSF,538258.1,53938.074,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+32423,West,Nyamasheke,Mixed,1019.823,1019.8228,70.0,50.0,3.0,1.0,0.0,0.0,Agricultural,Taro
+3471,East,Nyagatare,Large Scale Farmer/LSF,4570312.0,153888.6298999998,99.0,99.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+42201,East,Nyagatare,Agricultural land on hillside,2546.717,2546.717,90.0,85.0,2.0,1.0,1.0,0.0,Agricultural,Sorghum
+49797,East,Ngoma,Agricultural land on hillside,710.0251,710.02515,92.0,92.0,3.0,0.0,0.0,0.0,Agricultural,Cassava
+2451,North,Gakenke,Large Scale Farmer/LSF,1222361.0,1708.6189,85.0,85.0,1.0,1.0,1.0,1.0,Agricultural,Maize
+26807,West,Nyabihu,Agricultural land on hillside,116.9214,116.92139,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Irish potato
+50558,East,Ngoma,Agricultural land on hillside,355.2119,355.21191,40.0,70.0,2.0,1.0,0.0,0.0,Agricultural,Irish potato
+4762,East,Kirehe,Large Scale Farmer/LSF,213280.8,83254.972,90.0,95.0,1.0,0.0,1.0,1.0,Agricultural,Pepper
+42004,East,Nyagatare,Agricultural land on hillside,1305.151,1305.1506,60.0,60.0,2.0,0.0,1.0,0.0,Agricultural,Soybean
+49006,East,Kirehe,Agricultural land on hillside,1265.889,1265.8887,70.0,70.0,3.0,0.0,1.0,0.0,Agricultural,Irish potato
+11312,South,Gisagara,Agricultural land on hillside,771.7354,771.73535,50.0,50.0,3.0,0.0,0.0,0.0,Agricultural,Bush bean
+16294,South,Nyamagabe,Agricultural land on hillside,498.6916,498.69165,98.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Sweet potato
+53094,East,Bugesera,Agricultural land on hillside,924.7002,924.7002,25.0,25.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+32776,North,Rulindo,Agricultural land on hillside,483.8333,483.83325,9.0,9.0,2.0,1.0,0.0,0.0,Agricultural,Dessert banana
+49311,East,Kirehe,Agricultural land on hillside,2497.191,2497.1914,25.0,10.0,1.0,0.0,0.0,0.0,Agricultural,Taro
+18644,South,Muhanga,Agricultural land on hillside,1111.547,1111.5471,100.0,171.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+9093,South,Nyanza,Agricultural land on hillside,792.3855,792.3855,100.0,100.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+3101,East,Rwamagana,Large Scale Farmer/LSF,496138.3,5538.5588,100.0,100.0,1.0,0.0,0.0,0.0,Agricultural,Other perennial crop (Specify).
+8607,Kigali,Kicukiro,Agricultural land on hillside,1283.146,1283.1465,35.0,35.0,3.0,0.0,1.0,0.0,Agricultural,Cassava
+21588,South,Kamonyi,Agricultural land on hillside,2774.771,2774.7708,16.0,16.0,1.0,0.0,0.0,0.0,Agricultural,Dessert banana
+34732,North,Gakenke,Agricultural land on hillside,2946.844,2946.8438,4.0,4.0,5.0,1.0,1.0,0.0,Agricultural,Dessert banana
+28217,West,Ngororero,Agricultural land on hillside,976.8337,976.83374,80.0,80.0,2.0,1.0,1.0,0.0,Agricultural,Climbing bean
+42922,East,Nyagatare,Agricultural land in marshland,559.7639,559.76392,65.0,60.0,3.0,1.0,0.0,0.0,Agricultural,Sorghum
+3975,East,Gatsibo,Large Scale Farmer/LSF,4484239.0,153888.6298999998,100.0,100.0,1.0,1.0,1.0,1.0,Agricultural,Maize
+1354,South,Huye,Large Scale Farmer/LSF,458566.2,15872.442,85.0,85.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+50076,East,Ngoma,Agricultural land on hillside,1046.801,1046.8008,22.0,22.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+45804,East,Kayonza,Agricultural land on hillside,1174.318,1174.3181,95.0,95.0,2.0,1.0,0.0,0.0,Agricultural,Cooking banana
+15691,South,Nyamagabe,Agricultural land on hillside,1002.639,1002.639,98.0,98.0,2.0,1.0,1.0,0.0,Agricultural,Sweet potato
+27486,West,Ngororero,Agricultural land on hillside,484.6578,484.65784,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+53704,East,Bugesera,Agricultural land on hillside,2378.269,2378.2693,16.0,16.0,5.0,0.0,0.0,0.0,Agricultural,Cooking banana
+38704,North,Gicumbi,Agricultural land on hillside,180.2581,180.25806,79.0,50.0,4.0,1.0,0.0,0.0,Agricultural,Climbing bean
+46926,East,Kayonza,Agricultural land on hillside,5935.151,5935.1509,70.0,80.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+48598,East,Kirehe,Agricultural land on hillside,9197.328,9197.3279,20.0,20.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+39448,North,Gicumbi,Agricultural land on hillside,964.126,964.12598,15.0,15.0,3.0,1.0,0.0,0.0,Agricultural,Coffee
+41100,East,Rwamagana,Agricultural land on hillside,602.3816,602.38159,35.0,35.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+45013,East,Gatsibo,Agricultural land on hillside,988.5745,988.57446,95.0,95.0,1.0,1.0,0.0,0.0,Agricultural,Cabbage
+18064,South,Ruhango,Agricultural land on hillside,1408.534,1408.5339,100.0,100.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+49038,East,Kirehe,Agricultural land on hillside,878.4473,878.44727,37.0,37.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+19816,South,Muhanga,Agricultural land on hillside,862.7151,862.71509,72.0,72.0,1.0,1.0,0.0,0.0,Agricultural,Cassava
+5093,East,Ngoma,Large Scale Farmer/LSF,4109.803,4109.8032,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Dessert banana
+35056,North,Gakenke,Agricultural land on hillside,885.5461,885.54614,19.0,19.0,2.0,1.0,0.0,0.0,Agricultural,Dessert banana
+29682,West,Rusizi,Agricultural land on hillside,967.7621,967.76208,74.0,40.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+25475,West,Rutsiro,Mixed,116.33269200000001,116.0933197,39.0,39.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+46086,East,Kayonza,Agricultural land on hillside,1008.833,1008.833,50.0,50.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+19768,South,Muhanga,Agricultural land on hillside,476.4746,476.47461,60.0,60.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+51620,East,Ngoma,Agricultural land on hillside,3187.407,3187.4067,49.0,49.0,5.0,1.0,0.0,0.0,Agricultural,Cooking banana
+17048,South,Ruhango,Agricultural land on hillside,1201.157,1201.1572,100.0,100.0,4.0,1.0,0.0,0.0,Agricultural,Cassava
+48024,East,Kirehe,Agricultural land on hillside,336.8833,336.8833,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Paddy rice
+39040,North,Gicumbi,Agricultural land on hillside,637.3362,637.33618,4.0,4.0,1.0,1.0,1.0,0.0,Agricultural,Dessert banana
+31990,West,Nyamasheke,Agricultural land on hillside,1167.527,1167.5273,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Maize
+344,Kigali,Kicukiro,Large Scale Farmer/LSF,845018.9,20284.842,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+10165,South,Nyanza,Agricultural land on hillside,4523.267,4523.2673,72.0,72.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+2281,West,Nyamasheke,Large Scale Farmer/LSF,1465862.0,113153.71,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+968,South,Gisagara,Large Scale Farmer/LSF,1242662.0,153888.6298999998,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+43380,East,Nyagatare,Mixed,545.2419,545.24194,32.0,32.0,1.0,1.0,1.0,0.0,Agricultural,Banana for beer
+46571,East,Kayonza,Agricultural land on hillside,436.3452,436.34522,75.0,75.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+35000,North,Gakenke,Agricultural land on hillside,472.2517,472.25171,100.0,164.0,4.0,1.0,0.0,0.0,Agricultural,Cassava
+22253,South,Kamonyi,Mixed,674.1682,674.16821,25.0,30.0,4.0,0.0,1.0,0.0,Agricultural,Soybean
+16352,South,Nyamagabe,Agricultural land on hillside,237.1114,237.11145,35.0,30.0,4.0,1.0,0.0,0.0,Agricultural,Taro
+35512,North,Gakenke,Agricultural land in marshland,3734.756,3734.7556,50.0,15.0,5.0,1.0,1.0,0.0,Agricultural,Sweet potato
+35300,North,Gakenke,Agricultural land on hillside,252.9355,252.93555,66.0,25.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+38365,North,Gicumbi,Agricultural land on hillside,935.562,935.56201,14.0,14.0,4.0,1.0,0.0,0.0,Agricultural,Banana for beer
+19734,South,Muhanga,Agricultural land on hillside,610.194,610.19397,60.0,50.0,3.0,1.0,0.0,0.0,Agricultural,Taro
+30267,West,Rusizi,Agricultural land on hillside,617.1478,617.14783,100.0,100.0,1.0,0.0,0.0,0.0,Agricultural,Carrot
+9143,South,Nyanza,Agricultural land on hillside,948.7239,948.72388,15.0,15.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+43000,East,Nyagatare,Rangeland,9222.691,9222.6912,57.0,57.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+8983,South,Nyanza,Agricultural land on hillside,6207.619,6207.6187,1.0,15.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+21115,South,Kamonyi,Agricultural land on hillside,296.4651,296.46509,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Maize
+15200,South,Huye,Mixed,578.3709,578.37085,85.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+10179,South,Nyanza,Agricultural land on hillside,2256.983,2256.9827,15.0,20.0,4.0,1.0,1.0,0.0,Agricultural,Climbing bean
+24232,West,Rutsiro,Agricultural land on hillside,924.5054,924.50537,36.0,36.0,4.0,1.0,0.0,0.0,Agricultural,Cassava
+30764,West,Rusizi,Mixed,662.9829,662.98291,100.0,171.0,1.0,0.0,1.0,0.0,Agricultural,Banana for beer
+25714,West,Rubavu,Agricultural land on hillside,315.3461,315.34607,100.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Climbing bean
+34787,North,Gakenke,Agricultural land on hillside,2722.128,2722.1282,100.0,155.0,1.0,1.0,1.0,0.0,Agricultural,Banana for beer
+32369,West,Nyamasheke,Mixed,1591.357,1591.3566,100.0,100.0,1.0,0.0,0.0,0.0,Agricultural,Tea
+18821,South,Muhanga,Agricultural land on hillside,541.8608,541.86084,57.0,57.0,3.0,1.0,0.0,0.0,Agricultural,Cooking banana
+4324,East,Kayonza,Large Scale Farmer/LSF,13141.36,13141.36,20.0,20.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+21774,South,Kamonyi,Agricultural land on hillside,252.7891,252.78906,100.0,100.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+4084,East,Gatsibo,Large Scale Farmer/LSF,296140.5,153888.6298999998,97.0,97.0,1.0,1.0,1.0,1.0,Agricultural,Maize
+3986,East,Gatsibo,Large Scale Farmer/LSF,4484239.0,111422.22,98.0,98.0,1.0,1.0,1.0,1.0,Agricultural,Maize
+23980,West,Karongi,Agricultural land on hillside,2366.677,2366.6772,70.0,70.0,1.0,1.0,1.0,0.0,Agricultural,Pineapple
+13186,South,Nyaruguru,Agricultural land on hillside,510.2976,510.29761,15.0,15.0,4.0,1.0,1.0,0.0,Agricultural,Sun flower
+21537,South,Kamonyi,Agricultural land on hillside,949.6082,949.60815,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Banana for beer
+14649,South,Huye,Agricultural land on hillside,2145.619,2145.6194,8.0,8.0,4.0,1.0,0.0,0.0,Agricultural,Cooking banana
+26618,West,Nyabihu,Agricultural land on hillside,974.2853,974.28528,95.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Climbing bean
+28600,West,Ngororero,Agricultural land on hillside,228.379,228.37903,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Climbing bean
+30143,West,Rusizi,Agricultural land on hillside,674.4843,674.48425,70.0,70.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+511,South,Nyanza,Large Scale Farmer/LSF,1735113.0,14987.757,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+17496,South,Ruhango,Agricultural land on hillside,895.9255,895.92554,95.0,95.0,1.0,0.0,0.0,0.0,Agricultural,Cassava
+23482,West,Karongi,Agricultural land on hillside,537.4205,537.42053,15.0,15.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+32358,West,Nyamasheke,Mixed,844.3179,844.31787,100.0,100.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+19736,South,Muhanga,Agricultural land on hillside,234.1853,234.1853,60.0,95.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+38677,North,Gicumbi,Agricultural land on hillside,1713.64,1713.6401,15.0,20.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+40633,East,Rwamagana,Agricultural land on hillside,482.1709,482.1709,90.0,60.0,3.0,1.0,1.0,0.0,Agricultural,Irish potato
+11774,South,Gisagara,Agricultural land on hillside,374.4226,374.42261,42.0,95.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+50028,East,Ngoma,Agricultural land on hillside,1962.397,1962.397,22.0,22.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+5341,East,Ngoma,Large Scale Farmer/LSF,43876.96,43876.962,10.0,10.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+40958,East,Rwamagana,Agricultural land on hillside,563.604,563.604,100.0,119.0,3.0,1.0,1.0,0.0,Agricultural,Cooking banana
+18675,South,Muhanga,Agricultural land on hillside,1906.347,1906.3472,3.0,3.0,4.0,1.0,0.0,0.0,Agricultural,Cooking banana
+35817,North,Musanze,Agricultural land on hillside,432.3726,432.37256,95.0,95.0,1.0,1.0,0.0,0.0,Agricultural,Sorghum
+9374,South,Nyanza,Agricultural land on hillside,1375.159,1375.1594,18.0,18.0,5.0,1.0,1.0,0.0,Agricultural,Cooking banana
+3634,East,Nyagatare,Large Scale Farmer/LSF,42552.09,42552.086,98.0,98.0,2.0,1.0,0.0,0.0,Agricultural,Bush bean
+36086,North,Musanze,Agricultural land on hillside,2077.466,2077.4658,97.0,97.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+452,South,Nyanza,Large Scale Farmer/LSF,960364.4,851.19824,95.0,95.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+26519,West,Nyabihu,Agricultural land on hillside,523.722,523.72205,15.0,30.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+27614,West,Ngororero,Agricultural land on hillside,319.5293,319.5293,80.0,80.0,2.0,1.0,0.0,0.0,Agricultural,Taro
+42795,East,Nyagatare,Agricultural land on hillside,221.6025,221.60254,60.0,60.0,3.0,0.0,1.0,0.0,Agricultural,Bush bean
+48573,East,Kirehe,Agricultural land on hillside,301.6091,301.60913,41.0,41.0,4.0,1.0,0.0,0.0,Agricultural,Cassava
+9837,South,Nyanza,Agricultural land on hillside,758.0847,758.08472,63.0,63.0,2.0,1.0,0.0,0.0,Agricultural,Dessert banana
+53060,East,Bugesera,Agricultural land on hillside,876.574,876.57398,15.0,10.0,4.0,1.0,1.0,0.0,Agricultural,Sweet potato
+1493,South,Huye,Large Scale Farmer/LSF,651640.2,7167.7598,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+28462,West,Ngororero,Agricultural land on hillside,2022.9,2022.9003,100.0,130.0,1.0,1.0,1.0,0.0,Agricultural,Banana for beer
+45708,East,Kayonza,Agricultural land on hillside,2057.833,2057.8335,40.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+33805,North,Rulindo,Mixed,826.1641,826.16406,20.0,20.0,5.0,1.0,1.0,0.0,Agricultural,Bush bean
+14967,South,Huye,Agricultural land on hillside,318.0145,318.01453,25.0,25.0,3.0,0.0,0.0,0.0,Agricultural,Cooking banana
+22864,West,Karongi,Agricultural land on hillside,21618.18,21618.182,100.0,100.0,1.0,0.0,1.0,0.0,Agricultural,Tea
+51666,East,Ngoma,Agricultural land on hillside,4842.61,4842.6104,20.0,70.0,3.0,1.0,1.0,0.0,Agricultural,Taro
+52046,East,Ngoma,Mixed,1623.001,1623.0015,95.0,95.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+19048,South,Muhanga,Agricultural land on hillside,4103.129,4103.1287,8.0,8.0,3.0,1.0,0.0,0.0,Agricultural,Cooking banana
+12942,South,Nyaruguru,Agricultural land on hillside,503.0724,503.07239,42.0,42.0,2.0,1.0,0.0,0.0,Agricultural,Dessert banana
+36449,North,Musanze,Agricultural land on hillside,338.9768,338.97681,80.0,85.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+6045,East,Bugesera,Large Scale Farmer/LSF,742.0854,742.08545,40.0,40.0,3.0,1.0,0.0,0.0,Agricultural,Taro
+33544,North,Rulindo,Agricultural land on hillside,664.978,664.97803,60.0,40.0,3.0,1.0,1.0,0.0,Agricultural,Sweet potato
+19847,South,Muhanga,Agricultural land on hillside,173.8193,173.81934,40.0,65.0,2.0,1.0,0.0,0.0,Agricultural,Taro
+6108,Kigali,Nyarugenge,Agricultural land on hillside,292.9595,292.95947,100.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Irish potato
+47628,East,Kirehe,Agricultural land on hillside,714.3936,714.39355,50.0,50.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+10184,South,Nyanza,Agricultural land on hillside,2256.983,2256.9827,25.0,25.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+27398,West,Ngororero,Agricultural land on hillside,1143.072,1143.0715,20.0,20.0,5.0,1.0,1.0,0.0,Agricultural,Bush bean
+14700,South,Huye,Agricultural land on hillside,125.3186,125.3186,100.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Cassava
+18183,South,Ruhango,Agricultural land on hillside,551.1936,551.1936,75.0,90.0,2.0,0.0,1.0,0.0,Agricultural,Coffee
+49628,East,Kirehe,Mixed,921.9956,921.9956,45.0,70.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+54033,East,Bugesera,Mixed,1588.964,1588.9636,57.0,57.0,1.0,1.0,0.0,0.0,Agricultural,Cooking banana
+53370,East,Bugesera,Agricultural land on hillside,409.4172,409.41724,40.0,40.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+300,Kigali,Gasabo,Large Scale Farmer/LSF,3076.701,3076.7007,10.0,10.0,2.0,0.0,0.0,0.0,Agricultural,Dessert banana
+41765,East,Nyagatare,Agricultural land on hillside,675.1816,675.18164,100.0,100.0,2.0,1.0,1.0,0.0,Agricultural,Soybean
+48125,East,Kirehe,Agricultural land on hillside,3403.441,3403.4412,100.0,100.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+18759,South,Muhanga,Agricultural land on hillside,1157.268,1157.2678,30.0,30.0,2.0,1.0,1.0,0.0,Agricultural,Banana for beer
+8952,South,Nyanza,Agricultural land on hillside,3162.755,3162.7546,20.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Sweet potato
+53933,East,Bugesera,Agricultural land on hillside,1511.804,1511.804,21.0,21.0,1.0,1.0,0.0,0.0,Agricultural,Cooking banana
+25340,West,Rutsiro,Agricultural land on hillside,1588.866,1588.8657,47.0,20.0,3.0,1.0,0.0,0.0,Agricultural,Irish potato
+52304,East,Bugesera,Agricultural land on hillside,403.356,403.35596,95.0,100.0,1.0,0.0,1.0,0.0,Agricultural,Bush bean
+14512,South,Huye,Agricultural land on hillside,951.353,951.35303,100.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+29231,West,Rusizi,Agricultural land on hillside,1230.674,1230.6737,41.0,45.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+28196,West,Ngororero,Agricultural land on hillside,3271.516,3271.516,100.0,105.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+20753,South,Kamonyi,Agricultural land on hillside,2032.415,2032.4146,70.0,70.0,4.0,1.0,1.0,0.0,Agricultural,Cooking banana
+42322,East,Nyagatare,Agricultural land on hillside,331.498,331.49805,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Cassava
+54258,East,Bugesera,Mixed,605.7424,605.74243,65.0,100.0,2.0,1.0,1.0,0.0,Agricultural,Groundnut
+9312,South,Nyanza,Agricultural land on hillside,1907.556,1907.5562,45.0,60.0,5.0,1.0,0.0,0.0,Agricultural,Climbing bean
+49289,East,Kirehe,Agricultural land on hillside,662.3362,662.33618,100.0,119.0,3.0,0.0,0.0,0.0,Agricultural,Cooking banana
+13105,South,Nyaruguru,Agricultural land on hillside,547.9343,547.93433,90.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Coffee
+26545,West,Nyabihu,Agricultural land on hillside,1259.79,1259.7898,95.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+24664,West,Rutsiro,Agricultural land on hillside,753.3446,753.3446,83.0,80.0,2.0,1.0,0.0,0.0,Agricultural,Irish potato
+19460,South,Muhanga,Agricultural land on hillside,376.0149,376.01489,35.0,75.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+7698,Kigali,Gasabo,Agricultural land on hillside,463.5659,463.56592,75.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Soybean
+53274,East,Bugesera,Agricultural land on hillside,1304.892,1304.8921,30.0,30.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+13552,South,Nyaruguru,Agricultural land on hillside,116.33269200000001,116.0933197,90.0,95.0,1.0,1.0,1.0,0.0,Agricultural,Climbing bean
+27556,West,Ngororero,Agricultural land on hillside,204.1403,204.14026,90.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+16147,South,Nyamagabe,Agricultural land on hillside,581.9282,581.92822,20.0,10.0,1.0,0.0,0.0,0.0,Agricultural,Sweet potato
+42799,East,Nyagatare,Agricultural land on hillside,2435.132,2435.1318,100.0,107.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+10867,South,Gisagara,Agricultural land on hillside,317.1357,317.13574,96.0,96.0,1.0,0.0,0.0,0.0,Agricultural,Cassava
+29484,West,Rusizi,Agricultural land on hillside,779.2162,779.21619,50.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+49945,East,Ngoma,Agricultural land on hillside,422.5698,422.56982,54.0,54.0,5.0,1.0,1.0,0.0,Agricultural,Banana for beer
+34772,North,Gakenke,Agricultural land on hillside,800.6128,800.61279,20.0,20.0,4.0,1.0,1.0,0.0,Agricultural,Irish potato
+19326,South,Muhanga,Agricultural land on hillside,303.2065,303.20654,100.0,125.0,2.0,1.0,0.0,0.0,Agricultural,Banana for beer
+5276,East,Ngoma,Large Scale Farmer/LSF,2688403.0,56904.042,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+35283,North,Gakenke,Agricultural land on hillside,1789.713,1789.7129,15.0,20.0,5.0,1.0,0.0,0.0,Agricultural,Bush bean
+42919,East,Nyagatare,Agricultural land in marshland,1132.732,1132.7317,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+7047,Kigali,Gasabo,Agricultural land on hillside,1253.031,1253.0315,7.0,7.0,3.0,1.0,1.0,0.0,Agricultural,Banana for beer
+52578,East,Bugesera,Agricultural land on hillside,444.6658,444.66577,30.0,30.0,2.0,0.0,1.0,0.0,Agricultural,Cassava
+16670,South,Nyamagabe,Mixed,116.33269200000001,116.0933197,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Sweet potato
+39387,North,Gicumbi,Agricultural land on hillside,1043.463,1043.4626,2.0,2.0,4.0,1.0,1.0,0.0,Agricultural,Dessert banana
+22680,West,Karongi,Agricultural land on hillside,388.6926,388.69263,40.0,50.0,5.0,1.0,1.0,0.0,Agricultural,Climbing bean
+28699,West,Ngororero,Agricultural land on hillside,396.1039,396.10388,15.0,15.0,4.0,1.0,0.0,0.0,Agricultural,Climbing bean
+9834,South,Nyanza,Agricultural land on hillside,625.2306,625.23059,85.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Climbing bean
+37047,North,Burera,Agricultural land on hillside,205.6467,205.64673,80.0,90.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+13063,South,Nyaruguru,Agricultural land on hillside,362.4655,362.46545,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Sweet potato
+44021,East,Gatsibo,Agricultural land on hillside,478.2686,478.26855,8.0,8.0,3.0,1.0,0.0,0.0,Agricultural,Dessert banana
+11736,South,Gisagara,Agricultural land on hillside,1881.646,1881.6458,22.0,22.0,4.0,0.0,0.0,0.0,Agricultural,Banana for beer
+6543,Kigali,Nyarugenge,Agricultural land in marshland,35963.96,35963.959,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Sugar cane
+35694,North,Musanze,Agricultural land on hillside,1153.355,1153.355,12.0,12.0,1.0,1.0,1.0,0.0,Agricultural,Dessert banana
+47753,East,Kirehe,Agricultural land on hillside,935.3308,935.33081,43.0,43.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+49267,East,Kirehe,Agricultural land on hillside,1582.193,1582.1934,10.0,10.0,3.0,1.0,0.0,0.0,Agricultural,Maize
+20317,South,Muhanga,Mixed,1347.669,1347.6694,40.0,30.0,3.0,0.0,1.0,0.0,Agricultural,Taro
+51792,East,Ngoma,Mixed,1298.608,1298.6077,90.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+811,South,Gisagara,Large Scale Farmer/LSF,1611589.0,7838.1187,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+32378,West,Nyamasheke,Mixed,473.2208,473.22082,80.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Climbing bean
+1437,South,Huye,Large Scale Farmer/LSF,426346.8,8705.6733,95.0,95.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+22564,West,Karongi,Agricultural land on hillside,633.1868,633.18677,90.0,100.0,1.0,0.0,0.0,0.0,Agricultural,Climbing bean
+52271,East,Bugesera,Agricultural land on hillside,635.5791,635.5791,70.0,70.0,3.0,0.0,0.0,0.0,Agricultural,Groundnut
+35942,North,Musanze,Agricultural land on hillside,577.5134,577.51343,95.0,95.0,1.0,1.0,0.0,0.0,Agricultural,Irish potato
+11740,South,Gisagara,Agricultural land on hillside,578.9822,578.98218,55.0,95.0,1.0,0.0,0.0,0.0,Agricultural,Climbing bean
+10284,South,Nyanza,Agricultural land on hillside,697.2251,697.2251,90.0,90.0,4.0,0.0,1.0,0.0,Agricultural,Bush bean
+5222,East,Ngoma,Large Scale Farmer/LSF,538258.1,3957.5247,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+30239,West,Rusizi,Agricultural land on hillside,571.7196,571.7196,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Groundnut
+13065,South,Nyaruguru,Agricultural land on hillside,608.6649,608.66492,99.0,99.0,3.0,1.0,0.0,0.0,Agricultural,Banana for beer
+51320,East,Ngoma,Agricultural land on hillside,2777.825,2777.8252,93.0,93.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+29035,West,Ngororero,Mixed,591.457,591.45703,10.0,10.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+49830,East,Ngoma,Agricultural land on hillside,1158.242,1158.2419,77.0,77.0,1.0,1.0,1.0,0.0,Agricultural,Banana for beer
+42581,East,Nyagatare,Agricultural land on hillside,23622.34,23622.338,10.0,10.0,3.0,0.0,0.0,0.0,Agricultural,Groundnut
+45964,East,Kayonza,Agricultural land on hillside,1211.397,1211.3967,60.0,60.0,4.0,0.0,0.0,0.0,Agricultural,Bush bean
+51718,East,Ngoma,Agricultural land on hillside,176.9124,176.91235,94.0,40.0,3.0,0.0,0.0,0.0,Agricultural,Maize
+3921,East,Gatsibo,Large Scale Farmer/LSF,22574.73,12706.351,100.0,100.0,1.0,0.0,0.0,0.0,Pasture,Napia grass for fodder
+52813,East,Bugesera,Agricultural land on hillside,1668.841,1668.8406,21.0,70.0,3.0,1.0,1.0,0.0,Agricultural,Sorghum
+20745,South,Kamonyi,Agricultural land on hillside,1033.039,1033.0386,4.0,4.0,4.0,1.0,1.0,0.0,Agricultural,Cooking banana
+19317,South,Muhanga,Agricultural land on hillside,1122.712,1122.7122,10.0,10.0,1.0,1.0,0.0,0.0,Agricultural,Cassava
+20551,South,Kamonyi,Agricultural land on hillside,676.947,676.94702,60.0,70.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+27352,West,Ngororero,Agricultural land on hillside,899.6486,899.64856,18.0,18.0,2.0,1.0,1.0,0.0,Agricultural,Cooking banana
+31753,West,Nyamasheke,Agricultural land on hillside,415.7948,415.7948,35.0,15.0,3.0,1.0,1.0,0.0,Agricultural,Taro
+21549,South,Kamonyi,Agricultural land on hillside,1370.368,1370.3682,12.0,20.0,5.0,1.0,0.0,0.0,Agricultural,Maize
+36393,North,Musanze,Agricultural land on hillside,419.1824,419.18237,90.0,80.0,3.0,0.0,0.0,0.0,Agricultural,Taro
+10651,South,Nyanza,Agricultural land on hillside,792.626,792.62598,100.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+27956,West,Ngororero,Agricultural land on hillside,4296.66,4296.6604,50.0,50.0,5.0,1.0,0.0,0.0,Agricultural,Climbing bean
+13230,South,Nyaruguru,Agricultural land on hillside,440.4661,440.46606,100.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+35131,North,Gakenke,Agricultural land on hillside,163.1428,163.14282,100.0,170.0,2.0,1.0,0.0,0.0,Agricultural,Cassava
+34832,North,Gakenke,Agricultural land on hillside,133.1604,133.1604,98.0,98.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+3368,East,Nyagatare,Large Scale Farmer/LSF,1330018.0,39459.335,99.0,99.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+45499,East,Gatsibo,Mixed,465.7927,465.79273,93.0,93.0,1.0,0.0,0.0,0.0,Agricultural,Cooking banana
+37378,North,Burera,Agricultural land on hillside,675.4634,675.46338,11.0,11.0,2.0,1.0,1.0,0.0,Agricultural,Dessert banana
+40036,East,Rwamagana,Agricultural land on hillside,1038.57,1038.5698,69.0,30.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+20590,South,Kamonyi,Agricultural land on hillside,694.7681,694.76807,36.0,36.0,5.0,1.0,1.0,0.0,Agricultural,Cassava
+13122,South,Nyaruguru,Agricultural land on hillside,2365.572,2365.5721,75.0,80.0,3.0,1.0,0.0,0.0,Agricultural,Climbing bean
+24109,West,Karongi,Mixed,935.3213,935.32129,30.0,20.0,3.0,0.0,1.0,0.0,Agricultural,Sweet potato
+34675,North,Gakenke,Agricultural land on hillside,776.1702,776.17017,90.0,90.0,2.0,1.0,1.0,0.0,Agricultural,Climbing bean
+32644,North,Rulindo,Agricultural land on hillside,951.4275,951.42749,30.0,50.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+5733,East,Bugesera,Large Scale Farmer/LSF,1869151.0,153888.6298999998,60.0,60.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+39850,East,Rwamagana,Agricultural land on hillside,6173.146,6173.1462,10.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Sun flower
+8659,Kigali,Kicukiro,Agricultural land on hillside,1630.902,1630.9023,40.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+51271,East,Ngoma,Agricultural land on hillside,5302.564,5302.5637,65.0,65.0,3.0,1.0,1.0,0.0,Agricultural,Irish potato
+15949,South,Nyamagabe,Agricultural land on hillside,18912.33,18912.333,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Tea
+22025,South,Kamonyi,Agricultural land on hillside,1122.106,1122.1064,40.0,80.0,2.0,1.0,1.0,0.0,Agricultural,Maize
+14408,South,Huye,Agricultural land on hillside,364.9753,364.97534,10.0,10.0,1.0,0.0,0.0,0.0,Agricultural,Cooking banana
+38345,North,Gicumbi,Agricultural land on hillside,601.7102,601.7102,10.0,20.0,1.0,1.0,1.0,0.0,Agricultural,Taro
+29797,West,Rusizi,Agricultural land on hillside,1322.807,1322.807,100.0,100.0,4.0,1.0,1.0,0.0,Agricultural,Cassava
+4794,East,Kirehe,Large Scale Farmer/LSF,4570312.0,44770.104,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+31783,West,Nyamasheke,Agricultural land on hillside,1141.588,1141.5875,15.0,15.0,3.0,1.0,1.0,0.0,Agricultural,Sugar cane
+15962,South,Nyamagabe,Agricultural land on hillside,661.4723,661.47229,100.0,100.0,3.0,1.0,0.0,0.0,Agricultural,Cassava
+26855,West,Nyabihu,Agricultural land on hillside,2526.853,2526.853,20.0,20.0,2.0,0.0,0.0,0.0,Agricultural,Pea
+53567,East,Bugesera,Agricultural land on hillside,1067.519,1067.519,45.0,90.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+50154,East,Ngoma,Agricultural land on hillside,2379.162,2379.1616,10.0,20.0,5.0,0.0,1.0,0.0,Agricultural,Maize
+28335,West,Ngororero,Agricultural land on hillside,160.0762,160.07617,100.0,113.0,2.0,1.0,1.0,0.0,Agricultural,Cassava
+11060,South,Gisagara,Agricultural land on hillside,153.2422,153.24219,90.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Soybean
+47916,East,Kirehe,Agricultural land on hillside,2121.51,2121.5095,32.0,32.0,4.0,0.0,0.0,0.0,Agricultural,Banana for beer
+36898,North,Burera,Agricultural land on hillside,770.9041,770.90405,80.0,100.0,2.0,1.0,0.0,0.0,Agricultural,Maize
+46181,East,Kayonza,Agricultural land on hillside,1437.545,1437.5452,80.0,80.0,1.0,1.0,1.0,0.0,Agricultural,Coffee
+43569,East,Gatsibo,Agricultural land on hillside,1736.472,1736.4717,45.0,45.0,3.0,1.0,1.0,0.0,Agricultural,Groundnut
+37863,North,Burera,Agricultural land in marshland,631.1016,631.10156,70.0,70.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+27524,West,Ngororero,Agricultural land on hillside,1208.53,1208.5295,70.0,60.0,4.0,1.0,0.0,0.0,Agricultural,Sweet potato
+14823,South,Huye,Agricultural land on hillside,483.7603,483.76025,9.0,9.0,3.0,1.0,0.0,0.0,Agricultural,Dessert banana
+52499,East,Bugesera,Agricultural land on hillside,865.0967,865.09668,10.0,10.0,4.0,0.0,1.0,0.0,Agricultural,Groundnut
+45200,East,Gatsibo,Agricultural land on hillside,272.9749,272.97485,87.0,87.0,2.0,1.0,0.0,0.0,Agricultural,Cooking banana
+43403,East,Nyagatare,Mixed,4711.553,4711.5527,50.0,50.0,2.0,0.0,0.0,0.0,Agricultural,Bush bean
+32179,West,Nyamasheke,Agricultural land on hillside,301.8066,301.80664,80.0,100.0,3.0,1.0,1.0,0.0,Agricultural,Climbing bean
+20984,South,Kamonyi,Agricultural land on hillside,889.2219,889.22192,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Cassava
+49419,East,Kirehe,Agricultural land on hillside,1670.975,1670.9751,64.0,15.0,3.0,0.0,1.0,0.0,Agricultural,Bush bean
+32439,West,Nyamasheke,Mixed,413.0925,413.09253,15.0,15.0,4.0,0.0,0.0,0.0,Agricultural,Soybean
+42285,East,Nyagatare,Agricultural land on hillside,5186.044,5186.0439,10.0,10.0,3.0,0.0,1.0,0.0,Agricultural,Maize
+29583,West,Rusizi,Agricultural land on hillside,1109.452,1109.4523,100.0,100.0,1.0,0.0,1.0,0.0,Agricultural,Cassava
+37873,North,Burera,Agricultural land in marshland,671.1567,671.15674,30.0,20.0,2.0,1.0,0.0,0.0,Agricultural,Irish potato
+7026,Kigali,Gasabo,Agricultural land on hillside,1083.469,1083.4688,60.0,60.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+21767,South,Kamonyi,Agricultural land on hillside,2117.017,2117.0171,30.0,20.0,3.0,0.0,0.0,0.0,Agricultural,Sweet potato
+2788,East,Rwamagana,Large Scale Farmer/LSF,13254.89,13254.893,100.0,100.0,1.0,1.0,0.0,0.0,Pasture,Napia grass for fodder
+2245,West,Nyamasheke,Large Scale Farmer/LSF,337153.7,20910.808,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Coffee
+43699,East,Gatsibo,Agricultural land on hillside,3913.977,3913.9773,15.0,15.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+40332,East,Rwamagana,Agricultural land on hillside,1622.321,1622.321,21.0,30.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+2186,West,Rusizi,Large Scale Farmer/LSF,3744901.0,17766.618,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+8282,Kigali,Kicukiro,Agricultural land on hillside,791.4495,791.44946,44.0,44.0,3.0,0.0,1.0,0.0,Agricultural,Cooking banana
+35813,North,Musanze,Agricultural land on hillside,1215.28,1215.2795,100.0,90.0,4.0,0.0,0.0,0.0,Agricultural,Maize
+26788,West,Nyabihu,Agricultural land on hillside,546.4377,546.43774,95.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Climbing bean
+31670,West,Nyamasheke,Agricultural land on hillside,3086.782,3086.7817,35.0,40.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+15639,South,Nyamagabe,Agricultural land on hillside,359.3711,359.37109,20.0,20.0,1.0,1.0,1.0,0.0,Agricultural,Banana for beer
+40208,East,Rwamagana,Agricultural land on hillside,5009.818,5009.8181,20.0,30.0,4.0,1.0,1.0,0.0,Agricultural,Maize
+20577,South,Kamonyi,Agricultural land on hillside,1927.082,1927.0823,22.0,25.0,4.0,1.0,0.0,0.0,Agricultural,Bush bean
+32365,West,Nyamasheke,Mixed,412.6908,412.6908,35.0,20.0,4.0,1.0,0.0,0.0,Agricultural,Sweet potato
+13943,South,Huye,Agricultural land on hillside,935.7185,935.71851,100.0,101.0,3.0,0.0,0.0,0.0,Agricultural,Cassava
+8488,Kigali,Kicukiro,Agricultural land on hillside,255.2139,255.21387,74.0,74.0,1.0,0.0,0.0,0.0,Agricultural,Banana for beer
+32669,North,Rulindo,Agricultural land on hillside,337.3376,337.33765,100.0,100.0,1.0,1.0,1.0,0.0,Agricultural,Sweet potato
+36296,North,Musanze,Agricultural land on hillside,780.7676,780.76758,90.0,95.0,1.0,1.0,0.0,0.0,Agricultural,Climbing bean
+15848,South,Nyamagabe,Agricultural land on hillside,182.7762,182.77624,95.0,95.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+45852,East,Kayonza,Agricultural land on hillside,1868.151,1868.1514,100.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+28751,West,Ngororero,Agricultural land on hillside,1675.126,1675.126,45.0,45.0,3.0,1.0,0.0,0.0,Agricultural,Dessert banana
+48711,East,Kirehe,Agricultural land on hillside,786.8772,786.8772,27.0,27.0,2.0,1.0,0.0,0.0,Agricultural,Banana for beer
+46416,East,Kayonza,Agricultural land on hillside,892.4675,892.46753,30.0,30.0,3.0,1.0,1.0,0.0,Agricultural,Irish potato
+11567,South,Gisagara,Agricultural land on hillside,1476.938,1476.938,92.0,92.0,2.0,1.0,1.0,0.0,Agricultural,Banana for beer
+30324,West,Rusizi,Agricultural land on hillside,1569.719,1569.7194,42.0,50.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+3653,East,Nyagatare,Large Scale Farmer/LSF,9992.209,9992.209,98.0,98.0,2.0,1.0,1.0,0.0,Agricultural,Bush bean
+20140,South,Muhanga,Agricultural land in marshland,145.0056,145.00562,100.0,100.0,1.0,1.0,0.0,0.0,Agricultural,Sweet potato
+29787,West,Rusizi,Agricultural land on hillside,741.2686,741.26855,39.0,25.0,4.0,0.0,1.0,0.0,Agricultural,Bush bean
+17137,South,Ruhango,Agricultural land on hillside,253.6277,253.62769,100.0,100.0,2.0,0.0,0.0,0.0,Agricultural,Cassava
+35499,North,Gakenke,Agricultural land in marshland,680.7856,680.78565,20.0,20.0,2.0,1.0,0.0,0.0,Agricultural,Soybean
+54078,East,Bugesera,Mixed,1299.351,1299.3511,45.0,45.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+8615,Kigali,Kicukiro,Agricultural land on hillside,684.0818,684.08179,65.0,95.0,3.0,0.0,1.0,0.0,Agricultural,Bush bean
+50360,East,Ngoma,Agricultural land on hillside,798.3313,798.3313,94.0,94.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+47617,East,Kirehe,Agricultural land on hillside,3373.174,3373.1736,10.0,10.0,5.0,1.0,1.0,0.0,Agricultural,Maize
+23167,West,Karongi,Agricultural land on hillside,2326.363,2326.3632,100.0,100.0,5.0,1.0,1.0,0.0,Agricultural,Cassava
+41782,East,Nyagatare,Agricultural land on hillside,1317.132,1317.1316,15.0,20.0,2.0,1.0,0.0,0.0,Agricultural,Climbing bean
+5098,East,Ngoma,Large Scale Farmer/LSF,5314.613,5314.6133,100.0,100.0,4.0,0.0,1.0,0.0,Agricultural,Amaranth
+47865,East,Kirehe,Agricultural land on hillside,2559.69,2559.6899,38.0,38.0,3.0,0.0,1.0,0.0,Agricultural,Cassava
+29495,West,Rusizi,Agricultural land on hillside,2924.628,2924.6278,40.0,40.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+8055,Kigali,Gasabo,Mixed,4188.504,4188.5037,60.0,60.0,3.0,0.0,0.0,0.0,Agricultural,Maize
+19302,South,Muhanga,Agricultural land on hillside,603.146,603.146,36.0,36.0,1.0,1.0,1.0,0.0,Agricultural,Dessert banana
+3352,East,Nyagatare,Large Scale Farmer/LSF,948.2722,948.27222,90.0,90.0,3.0,1.0,1.0,0.0,Agricultural,Bush bean
+34875,North,Gakenke,Agricultural land on hillside,869.0723,869.07227,35.0,35.0,3.0,1.0,0.0,0.0,Agricultural,Climbing bean
+24080,West,Karongi,Agricultural land in marshland,767.8137,767.81372,20.0,10.0,2.0,1.0,0.0,0.0,Agricultural,Sweet potato
+43996,East,Gatsibo,Agricultural land on hillside,7369.14,7369.1401,60.0,60.0,5.0,1.0,1.0,0.0,Agricultural,Bush bean
+41865,East,Nyagatare,Agricultural land on hillside,2453.2,2453.2,1.0,2.0,3.0,0.0,1.0,0.0,Agricultural,Dessert banana
+22758,West,Karongi,Agricultural land on hillside,2486.466,2486.4657,30.0,30.0,2.0,0.0,1.0,0.0,Agricultural,Soybean
+5817,East,Bugesera,Large Scale Farmer/LSF,10192.05,2199.9187,95.0,95.0,1.0,1.0,1.0,0.0,Agricultural,Irish potato
+9277,South,Nyanza,Agricultural land on hillside,760.7136,760.71362,100.0,100.0,3.0,1.0,1.0,0.0,Agricultural,Cassava
+34813,North,Gakenke,Agricultural land on hillside,1138.166,1138.1663,5.0,5.0,2.0,1.0,1.0,0.0,Agricultural,Dessert banana
+33836,North,Rulindo,Mixed,805.2471,805.24707,100.0,149.0,1.0,0.0,1.0,0.0,Agricultural,Banana for beer
+53666,East,Bugesera,Agricultural land on hillside,340.8677,340.86768,51.0,95.0,3.0,0.0,0.0,0.0,Agricultural,Sorghum
+3751,East,Nyagatare,Large Scale Farmer/LSF,277108.7,13208.135,98.0,98.0,1.0,1.0,0.0,1.0,Agricultural,Pepper
+20964,South,Kamonyi,Agricultural land on hillside,911.0632,911.06323,37.0,45.0,3.0,1.0,1.0,0.0,Agricultural,Maize
+14297,South,Huye,Agricultural land on hillside,226.658,226.65796,100.0,80.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+35078,North,Gakenke,Agricultural land on hillside,337.9954,337.99536,20.0,20.0,3.0,1.0,0.0,0.0,Agricultural,Sugar cane
+6354,Kigali,Nyarugenge,Agricultural land on hillside,1346.468,1346.4683,100.0,100.0,4.0,1.0,0.0,0.0,Agricultural,Cassava
+19148,South,Muhanga,Agricultural land on hillside,1980.719,1980.719,15.0,15.0,1.0,0.0,0.0,0.0,Agricultural,Cassava
+13828,South,Nyaruguru,Mixed,387.4351,387.43506,100.0,100.0,1.0,1.0,1.0,1.0,Agricultural,Maize
+37254,North,Burera,Agricultural land on hillside,619.0825,619.08252,85.0,90.0,2.0,0.0,0.0,0.0,Agricultural,Maize
+46375,East,Kayonza,Agricultural land on hillside,1555.994,1555.9939,60.0,90.0,3.0,1.0,0.0,0.0,Agricultural,Bush bean
+8163,Kigali,Kicukiro,Agricultural land on hillside,703.835,703.83496,75.0,85.0,4.0,1.0,1.0,0.0,Agricultural,Bush bean
+14120,South,Huye,Agricultural land on hillside,1041.244,1041.2441,80.0,80.0,2.0,0.0,0.0,0.0,Agricultural,Maize for fodder
+5578,East,Bugesera,Large Scale Farmer/LSF,335190.3,2254.5872,100.0,100.0,1.0,1.0,0.0,1.0,Agricultural,Paddy rice
+1488,South,Huye,Large Scale Farmer/LSF,651640.2,31027.819,100.0,100.0,1.0,1.0,1.0,1.0,Agricultural,Paddy rice
+20991,South,Kamonyi,Agricultural land on hillside,621.5432,621.54321,30.0,30.0,4.0,1.0,1.0,0.0,Agricultural,Coffee
+12291,South,Gisagara,Agricultural land on hillside,1624.617,1624.6166,66.0,66.0,4.0,1.0,1.0,0.0,Agricultural,Banana for beer
+47673,East,Kirehe,Agricultural land on hillside,181.7087,181.70874,60.0,60.0,3.0,0.0,1.0,0.0,Agricultural,Pumpkin
