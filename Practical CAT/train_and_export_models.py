@@ -82,7 +82,7 @@ def build_q1_bundle() -> dict:
             name = "Premium stock-up shoppers"
             summary = "Highest income and largest baskets; fewer but bigger trips"
             action = "Offer premium / bulk promotions, home delivery, and loyalty tier upgrades"
-            color = "#0f766e"
+            color = "#7c3aed"
         elif visits_rank.loc[c] == 1:
             name = "Frequent neighbourhood top-up shoppers"
             summary = "Many visits, smaller baskets, live closer to the shop"
